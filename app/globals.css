@@ -65,7 +65,8 @@
   html { overflow-x: clip; }
   body { margin: 0; background: var(--canvas); color: var(--text); font-family: var(--font-ui); -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
-  code, .num { font-family: var(--font-num); }
+  code, .mono { font-family: var(--font-num); }
+  .num { font-variant-numeric: tabular-nums; }
 }
 
 @layer components {
@@ -101,7 +102,7 @@
   .field { border: 1px solid var(--border); background: var(--paper); border-radius: 8px; padding: 7px 9px; font-size: 14px; width: 100%; color: var(--text); font-family: inherit; }
 
   .seg { display: inline-flex; padding: 3px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--border); }
-  .seg button { padding: 5px 11px; border-radius: 7px; font-size: 13px; font-weight: 600; color: var(--text-2); cursor: pointer; font-family: var(--font-num); }
+  .seg button { padding: 5px 11px; border-radius: 7px; font-size: 13px; font-weight: 600; color: var(--text-2); cursor: pointer; font-variant-numeric: tabular-nums; }
   .seg button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
 
   /* The two sides of a break with the difference in the seam between them. */
@@ -111,7 +112,7 @@
   .side.missing { border-style: dashed; background: transparent; color: var(--muted); }
   .seam-mid { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0 12px; min-width: 120px; }
   .seam-line { width: 2px; flex: 1; background: repeating-linear-gradient(180deg, var(--break) 0 6px, transparent 6px 11px); opacity: .7; }
-  .seam-diff { font-family: var(--font-num); font-size: 13px; font-weight: 700; color: var(--break); background: var(--break-soft); padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
+  .seam-diff { font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 700; color: var(--break); background: var(--break-soft); padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
   @media (max-width: 720px) {
     .seam { grid-template-columns: minmax(0, 1fr); }
     .seam-mid { flex-direction: row; padding: 8px 0; min-width: 0; }

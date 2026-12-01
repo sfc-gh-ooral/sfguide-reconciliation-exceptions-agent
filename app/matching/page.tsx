@@ -49,7 +49,9 @@ export default function MatchingPage() {
     finally { setBusy(false); }
   };
   const pairs = (x: Matching, p: string) => x.passes.find((q) => q.PASS === p)?.PAIRS ?? 0;
-  const delta = (now: number, was: number) => (now === was ? null : <span className="num text-xs font-bold" style={{ color: now > was ? 'var(--match)' : 'var(--break)' }}>{now > was ? '+' : '−'}{Math.abs(now - was)}</span>);
+  // More matched pairs is good; more open breaks is bad.
+  const delta = (now: number, was: number, upIsGood = true) => (now === was ? null
+    : <span className="num text-xs font-bold" style={{ color: (now > was) === upIsGood ? 'var(--match)' : 'var(--break)' }}>{now > was ? '+' : '−'}{Math.abs(now - was)}</span>);
 
   return (
     <div className="space-y-5">
@@ -76,7 +78,7 @@ export default function MatchingPage() {
           </div>
         ))}
         <div className="card p-4" style={{ borderColor: 'color-mix(in srgb, var(--break) 45%, var(--border))' }}>
-          <div className="flex items-center justify-between gap-2"><div className="eyebrow" style={{ color: 'var(--break)' }}>Left as breaks</div>{result && delta(before.openBreaks, m.openBreaks)}</div>
+          <div className="flex items-center justify-between gap-2"><div className="eyebrow" style={{ color: 'var(--break)' }}>Left as breaks</div>{result && delta(m.openBreaks, before.openBreaks, false)}</div>
           <div className="num text-3xl font-bold tabular mt-1">{m.openBreaks}</div>
           <div className="text-xs muted">open breaks</div>
           <div className="text-xs text-2 mt-2">{m.unmatchedGl} ledger and {m.unmatchedBank} statement items unmatched, plus {m.positionBreaks} position differences</div>
@@ -117,7 +119,7 @@ export default function MatchingPage() {
               <thead><tr><th>Ledger name</th><th>Statement text</th><th className="text-right">Score</th><th className="text-right">Edits</th></tr></thead>
               <tbody>
                 {m.fuzzyExamples.map((f, i) => (
-                  <tr key={i}><td>{f.GL_CPTY}</td><td className="num text-xs">{f.BANK_CPTY}</td><td className="num text-right tabular">{f.SIM}</td><td className="num text-right tabular">{f.EDIT}</td></tr>
+                  <tr key={i}><td>{f.GL_CPTY}</td><td className="mono text-xs">{f.BANK_CPTY}</td><td className="num text-right tabular">{f.SIM}</td><td className="num text-right tabular">{f.EDIT}</td></tr>
                 ))}
                 {!m.fuzzyExamples.length && <tr><td colSpan={4} className="muted">No fuzzy matches at this threshold.</td></tr>}
               </tbody>

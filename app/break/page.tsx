@@ -58,7 +58,7 @@ function Detail({ d, onChange }: { d: BreakDetail; onChange: () => void }) {
       <Link href="/queue" className="inline-flex items-center gap-1 text-sm font-semibold no-underline muted hover:underline"><ArrowLeft className="w-4 h-4" aria-hidden />Exception queue</Link>
       <div className="flex items-start justify-between gap-4 flex-wrap">
         <div className="min-w-0">
-          <div className="eyebrow num">{b.BREAK_ID}</div>
+          <div className="eyebrow mono">{b.BREAK_ID}</div>
           <h1 className="page-title">{b.COUNTERPARTY}</h1>
           <div className="flex flex-wrap gap-1.5 mt-2">
             <Tag tone="ink">{b.BREAK_TYPE}</Tag><Tag>{b.RECON} · {b.ACCOUNT_ID}</Tag><Tag>{b.TEAM}</Tag>
@@ -103,7 +103,7 @@ function Detail({ d, onChange }: { d: BreakDetail; onChange: () => void }) {
               <Side kind="statement" title="Bank statement line" missing={d.bank ? undefined : 'No statement line found'}>
                 {d.bank && <>
                   <div className="num text-xl font-bold tabular">{amt(d.bank.AMOUNT, d.bank.CURRENCY)}</div>
-                  <dl className="kv mt-2"><dt>Value date</dt><dd className="num">{d.bank.VALUE_DATE}</dd><dt>Counterparty</dt><dd className="num text-xs">{d.bank.COUNTERPARTY_TEXT}</dd>
+                  <dl className="kv mt-2"><dt>Value date</dt><dd className="num">{d.bank.VALUE_DATE}</dd><dt>Counterparty</dt><dd className="mono text-xs">{d.bank.COUNTERPARTY_TEXT}</dd>
                     <dt>Narrative</dt><dd>{d.bank.NARRATIVE}</dd><dt>Bank ref</dt><dd className="num">{d.bank.BANK_REF}</dd><dt>Line</dt><dd className="num">{d.bank.LINE_ID}</dd></dl>
                 </>}
               </Side>
@@ -165,7 +165,7 @@ function Detail({ d, onChange }: { d: BreakDetail; onChange: () => void }) {
               <div className="overflow-x-auto relative">
                 <table className="data-table min-w-[560px]">
                   <thead><tr><th>Break</th><th>Counterparty</th><th>Type</th><th>Resolution</th><th>Closed</th></tr></thead>
-                  <tbody>{d.similar.map((s) => <tr key={s.BREAK_ID}><td className="num text-xs">{s.BREAK_ID}</td><td>{s.COUNTERPARTY}</td><td className="text-xs">{s.BREAK_TYPE}</td><td className="num text-xs">{s.RESOLUTION_CODE}</td><td className="num text-xs">{s.CLOSED_DATE}</td></tr>)}</tbody>
+                  <tbody>{d.similar.map((s) => <tr key={s.BREAK_ID}><td className="mono text-xs">{s.BREAK_ID}</td><td>{s.COUNTERPARTY}</td><td className="text-xs">{s.BREAK_TYPE}</td><td className="mono text-xs">{s.RESOLUTION_CODE}</td><td className="num text-xs">{s.CLOSED_DATE}</td></tr>)}</tbody>
                 </table>
               </div>
             </Card>

@@ -185,7 +185,7 @@ export async function actOnBreak(id: string, a: BreakAction): Promise<void> {
   const err = checkAction(a, d);
   if (err) throw new Error(err);
   const ev = (action: string, team: string, note: string) =>
-    query(`INSERT INTO ${DB}.APP.BREAK_EVENTS SELECT ?, SYSDATE(), 'Analyst', ?, ?, ?`, [id, action, team, note]);
+    query(`INSERT INTO ${DB}.APP.BREAK_EVENTS SELECT ?, ${DB}.RAW.BIZ_NOW(), 'Analyst', ?, ?, ?`, [id, action, team, note]);
   if (a.action === 'ACCEPT_FIX') {
     await query(`UPDATE ${DB}.APP.BREAKS SET STATUS = 'RESOLVED', RESOLUTION_CODE = ?, RESOLUTION_NOTE = ?, CLOSED_DATE = (SELECT AS_OF_DATE FROM ${DB}.RAW.CONFIG), UPDATED_AT = SYSDATE() WHERE BREAK_ID = ?`,
       [a.code, a.note.slice(0, 1000), id]);

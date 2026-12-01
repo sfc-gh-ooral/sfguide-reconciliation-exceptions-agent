@@ -32,7 +32,7 @@ Reconciliation is two columns of records that should agree. The look borrows fro
 Text tokens pass WCAG AA on `--paper` and `--surface-2` in both schemes. The two sides of a break are always drawn as a ledger card (ink edge) and a statement card (mint edge) with the difference in the seam between them.
 
 ## Type
-Figtree (UI and headings, 400 to 800) and Red Hat Mono (amounts, IDs, dates, tabular figures), both self-hosted with `next/font`. The landing page reuses the same woff2 files from `docs/fonts/` (SIL Open Font License, `docs/fonts/OFL.txt`).
+Figtree (UI, headings and amounts with tabular figures, 400 to 800) and Red Hat Mono (break IDs, resolution codes and raw statement text), both self-hosted with `next/font`. The landing page reuses the same woff2 files from `docs/fonts/` (SIL Open Font License, `docs/fonts/OFL-*.txt`).
 
 ## Layout
 - A top bar with the mark, the plain title "Reconciliation and Exceptions Agent", the statement date and the Sample/Live switch, and a row of tabs under it (Overview, Matching, Exception queue, Ask). No sidebar. On phones the tab row scrolls sideways inside itself.

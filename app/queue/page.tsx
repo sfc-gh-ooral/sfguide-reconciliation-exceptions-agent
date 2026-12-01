@@ -11,6 +11,15 @@ import { fetchQueue } from '@/lib/client';
 import type { QueueRow } from '@/lib/types';
 
 type SortKey = 'AGE_DAYS' | 'AMOUNT_USD' | 'COUNTERPARTY' | 'REASSIGNMENTS';
+type Sort = { k: SortKey; desc: boolean };
+
+function Th({ k, children, right, sort, setSort }: { k: SortKey; children: string; right?: boolean; sort: Sort; setSort: (s: Sort) => void }) {
+  return (
+    <th className={right ? 'text-right' : ''} aria-sort={sort.k === k ? (sort.desc ? 'descending' : 'ascending') : 'none'}>
+      <button onClick={() => setSort({ k, desc: sort.k === k ? !sort.desc : true })}>{children}<ArrowDownUp className="w-3 h-3" aria-hidden /></button>
+    </th>
+  );
+}
 
 export default function QueuePage() {
   const router = useRouter();
@@ -19,7 +28,7 @@ export default function QueuePage() {
   const [sla, setSla] = useState('ALL');
   const [type, setType] = useState('ALL');
   const [q, setQ] = useState('');
-  const [sort, setSort] = useState<{ k: SortKey; desc: boolean }>({ k: 'AGE_DAYS', desc: true });
+  const [sort, setSort] = useState<Sort>({ k: 'AGE_DAYS', desc: true });
 
   const rows = useMemo(() => {
     if (!data) return [];
@@ -32,11 +41,6 @@ export default function QueuePage() {
   if (error) return <ErrorBox error={error} />;
   if (loading || !data) return <Skeleton rows={5} />;
   const types = [...new Set(data.rows.map((r) => r.BREAK_TYPE))].sort();
-  const Th = ({ k, children, right }: { k: SortKey; children: string; right?: boolean }) => (
-    <th className={right ? 'text-right' : ''} aria-sort={sort.k === k ? (sort.desc ? 'descending' : 'ascending') : 'none'}>
-      <button onClick={() => setSort({ k, desc: sort.k === k ? !sort.desc : true })}>{children}<ArrowDownUp className="w-3 h-3" aria-hidden /></button>
-    </th>
-  );
 
   return (
     <div className="space-y-5">
@@ -82,11 +86,11 @@ export default function QueuePage() {
         </div>
         <div className="overflow-x-auto relative -mx-4 md:mx-0">
           <table className="data-table min-w-[860px]">
-            <thead><tr><th>Break</th><Th k="COUNTERPARTY">Counterparty</Th><th>Type</th><th>Team</th><Th k="AMOUNT_USD" right>Value</Th><Th k="AGE_DAYS" right>Age</Th><th>SLA</th><Th k="REASSIGNMENTS" right>Moves</Th></tr></thead>
+            <thead><tr><th>Break</th><Th k="COUNTERPARTY" sort={sort} setSort={setSort}>Counterparty</Th><th>Type</th><th>Team</th><Th k="AMOUNT_USD" right sort={sort} setSort={setSort}>Value</Th><Th k="AGE_DAYS" right sort={sort} setSort={setSort}>Age</Th><th>SLA</th><Th k="REASSIGNMENTS" right sort={sort} setSort={setSort}>Moves</Th></tr></thead>
             <tbody>
               {rows.map((r) => (
                 <tr key={r.BREAK_ID} className="click" onClick={() => router.push(`/break?id=${r.BREAK_ID}`)}>
-                  <td><Link href={`/break?id=${r.BREAK_ID}`} onClick={(e) => e.stopPropagation()} className="num text-xs font-semibold no-underline" style={{ color: 'var(--ink)' }}>{r.BREAK_ID}</Link>
+                  <td><Link href={`/break?id=${r.BREAK_ID}`} onClick={(e) => e.stopPropagation()} className="mono text-xs font-semibold no-underline" style={{ color: 'var(--ink)' }}>{r.BREAK_ID}</Link>
                     <div className="text-[11px] muted">{r.RECON} · {r.ACCOUNT_ID}</div></td>
                   <td>{r.COUNTERPARTY}</td>
                   <td className="text-xs">{r.BREAK_TYPE}</td>
