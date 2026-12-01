@@ -1,0 +1,388 @@
+BREAK_ID,RECON,ACCOUNT_ID,COUNTERPARTY,AMOUNT_USD,BREAK_TYPE,TEAM_ID,OPENED_DATE,CLOSED_DATE,RESOLUTION_CODE,RESOLVED_BY
+BH00001,Cash,SET-GBP-03,Aldervane Partners LLC,3427.99,Timing difference,CASH_OPS,2026-07-02,2026-07-17,TIMING_CLEARED,Auto
+BH00002,Cash,SET-EUR-02,Vantrella Motors Ltd,746.68,Missing ledger entry,TREASURY,2026-08-05,2026-08-12,GL_ENTRY_BOOKED,Analyst
+BH00003,Cash,OPS-USD-01,Ulvercombe Telecom Inc,1820.69,Timing difference,CASH_OPS,2026-07-20,2026-07-27,TIMING_CLEARED,Auto
+BH00004,Positions,CUS-001,Silvercairn Funds LP,56749.42,Quantity mismatch,SETTLEMENTS,2026-09-17,2026-09-18,CORPORATE_ACTION_BOOKED,Analyst
+BH00005,Cash,OPS-USD-01,Lindqvane Pharma Ltd,12684.77,Missing ledger entry,TREASURY,2026-09-10,2026-09-11,GL_ENTRY_BOOKED,Analyst
+BH00006,Cash,OPS-USD-01,Farranby Leasing LLC,16984.17,Missing bank entry,CASH_OPS,2026-07-27,2026-08-04,BANK_TRACE_RESOLVED,Analyst
+BH00007,Cash,OPS-USD-01,Fennimore Logistics Ltd,2575.17,Timing difference,CASH_OPS,2026-06-24,2026-06-29,TIMING_CLEARED,Analyst
+BH00008,Cash,SET-EUR-02,Marrowfield Utilities,34651.61,Timing difference,CASH_OPS,2026-08-05,2026-08-20,TIMING_CLEARED,Analyst
+BH00009,Cash,OPS-USD-01,Jessaline Systems Inc,5608.49,Timing difference,CASH_OPS,2026-06-02,2026-06-04,TIMING_CLEARED,Analyst
+BH00010,Cash,SET-GBP-03,Istrawell Insurance Co,3485.64,Timing difference,CASH_OPS,2026-06-01,2026-06-10,TIMING_CLEARED,Analyst
+BH00011,Cash,OPS-USD-01,Wexborough Water Co,16194.79,Timing difference,CASH_OPS,2026-07-29,2026-07-30,TIMING_CLEARED,Analyst
+BH00012,Cash,OPS-USD-01,Gorsedge Capital LP,28662.83,Timing difference,CASH_OPS,2026-09-15,2026-09-24,TIMING_CLEARED,Analyst
+BH00013,Cash,SET-EUR-02,Fennimore Logistics Ltd,25756.1,Missing ledger entry,TREASURY,2026-06-12,2026-06-18,GL_ENTRY_BOOKED,Analyst
+BH00014,Positions,CUS-001,Delmarra Foods Co,17904.61,Quantity mismatch,SETTLEMENTS,2026-06-24,2026-06-26,CORPORATE_ACTION_BOOKED,Analyst
+BH00015,Cash,OPS-USD-01,Istrawell Insurance Co,1771.67,Missing bank entry,CASH_OPS,2026-08-28,2026-08-31,BANK_TRACE_RESOLVED,Analyst
+BH00016,Cash,SET-GBP-03,Gorsedge Capital LP,7612.59,FX or rounding difference,FX_OPS,2026-08-10,2026-08-12,FX_ROUNDING_WRITE_OFF,Analyst
+BH00017,Cash,SET-GBP-03,Ambrevor Hotels Inc,1340.95,Counterparty name mismatch,CASH_OPS,2026-07-17,2026-07-22,ALIAS_ADDED,Analyst
+BH00018,Cash,OPS-USD-01,Brisketon Freight Inc,5144.83,Timing difference,CASH_OPS,2026-08-11,2026-08-12,TIMING_CLEARED,Analyst
+BH00019,Cash,SET-EUR-02,Ambrevor Hotels Inc,1835.22,FX or rounding difference,FX_OPS,2026-09-09,2026-09-10,FX_ROUNDING_WRITE_OFF,Analyst
+BH00020,Cash,SET-GBP-03,Zelterhorn Chemicals Ltd,3186.6,Counterparty name mismatch,CASH_OPS,2026-09-08,2026-09-10,ALIAS_ADDED,Analyst
+BH00021,Cash,SET-GBP-03,Caddoway Health Group,523.64,Missing bank entry,CASH_OPS,2026-09-11,2026-09-14,BANK_TRACE_RESOLVED,Analyst
+BH00022,Cash,SET-GBP-03,Quarrystone Metals Inc,4456.72,Missing bank entry,CASH_OPS,2026-06-23,2026-06-24,BANK_TRACE_RESOLVED,Analyst
+BH00023,Cash,SET-EUR-02,Yarrowdale Farms LLC,2018.1,Timing difference,CASH_OPS,2026-09-02,2026-09-03,TIMING_CLEARED,Auto
+BH00024,Cash,SET-EUR-02,Wexborough Water Co,28491.21,Missing ledger entry,TREASURY,2026-08-17,2026-08-18,GL_ENTRY_BOOKED,Analyst
+BH00025,Cash,OPS-USD-01,Ambrevor Hotels Inc,1527.74,FX or rounding difference,FX_OPS,2026-07-14,2026-07-17,FX_ROUNDING_WRITE_OFF,Analyst
+BH00026,Cash,OPS-USD-01,Ambrevor Hotels Inc,2326.3,Counterparty name mismatch,CASH_OPS,2026-08-17,2026-08-21,ALIAS_ADDED,Analyst
+BH00027,Cash,SET-GBP-03,Zelterhorn Chemicals Ltd,1983.85,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-30,2026-07-03,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00028,Cash,OPS-USD-01,Ulvercombe Telecom Inc,487.13,Counterparty name mismatch,CASH_OPS,2026-07-15,2026-07-22,ALIAS_ADDED,Analyst
+BH00029,Cash,SET-EUR-02,Korvantis Media LLC,1389.76,Missing ledger entry,TREASURY,2026-06-09,2026-06-10,GL_ENTRY_BOOKED,Analyst
+BH00030,Cash,SET-EUR-02,Korvantis Media LLC,2080.1,FX or rounding difference,FX_OPS,2026-09-10,2026-09-17,FX_ROUNDING_WRITE_OFF,Analyst
+BH00031,Cash,SET-EUR-02,Caddoway Health Group,6670.71,FX or rounding difference,FX_OPS,2026-09-03,2026-09-07,FX_ROUNDING_WRITE_OFF,Analyst
+BH00032,Positions,CUS-001,Yarrowdale Farms LLC,2029.72,Quantity mismatch,SETTLEMENTS,2026-06-23,2026-06-24,CORPORATE_ACTION_BOOKED,Analyst
+BH00033,Cash,SET-GBP-03,Pellingham Advisors LLC,19595.18,Missing bank entry,CASH_OPS,2026-08-24,2026-09-02,BANK_TRACE_RESOLVED,Analyst
+BH00034,Cash,OPS-USD-01,Wexborough Water Co,1610.68,Missing bank entry,CASH_OPS,2026-09-15,2026-09-16,BANK_TRACE_RESOLVED,Analyst
+BH00035,Cash,SET-EUR-02,Pellingham Advisors LLC,875.33,Settlement amount disagrees with confirm,SETTLEMENTS,2026-07-16,2026-07-21,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00036,Cash,SET-GBP-03,Orlavine Textiles Ltd,4248.31,Missing ledger entry,TREASURY,2026-06-18,2026-06-19,GL_ENTRY_BOOKED,Analyst
+BH00037,Cash,OPS-USD-01,Farranby Leasing LLC,5809.65,Timing difference,CASH_OPS,2026-09-01,2026-09-04,TIMING_CLEARED,Auto
+BH00038,Cash,SET-EUR-02,Belcastine Mining Ltd,6094.75,FX or rounding difference,FX_OPS,2026-08-31,2026-09-03,FX_ROUNDING_WRITE_OFF,Analyst
+BH00039,Cash,SET-GBP-03,Pellingham Advisors LLC,572.65,Counterparty name mismatch,CASH_OPS,2026-09-14,2026-09-16,ALIAS_ADDED,Analyst
+BH00040,Cash,SET-GBP-03,Embervale Energy LLC,1975.23,Settlement amount disagrees with confirm,SETTLEMENTS,2026-07-27,2026-07-28,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00041,Cash,SET-EUR-02,Nethercote Builders Inc,2235.04,Timing difference,CASH_OPS,2026-07-29,2026-08-06,TIMING_CLEARED,Auto
+BH00042,Cash,OPS-USD-01,Vantrella Motors Ltd,24441.72,Timing difference,CASH_OPS,2026-06-11,2026-06-12,TIMING_CLEARED,Analyst
+BH00043,Cash,SET-EUR-02,Farranby Leasing LLC,655.55,Missing ledger entry,TREASURY,2026-08-07,2026-08-10,GL_ENTRY_BOOKED,Analyst
+BH00044,Cash,SET-EUR-02,Quarrystone Metals Inc,4618.31,Counterparty name mismatch,CASH_OPS,2026-06-18,2026-06-19,ALIAS_ADDED,Analyst
+BH00045,Cash,SET-EUR-02,Nethercote Builders Inc,107.2,Missing bank entry,CASH_OPS,2026-07-06,2026-07-07,BANK_TRACE_RESOLVED,Analyst
+BH00046,Cash,OPS-USD-01,Corvenhall Software Inc,745.07,Missing ledger entry,TREASURY,2026-09-15,2026-09-17,GL_ENTRY_BOOKED,Analyst
+BH00047,Positions,CUS-001,Vantrella Motors Ltd,89203.82,Quantity mismatch,SETTLEMENTS,2026-06-18,2026-06-19,CORPORATE_ACTION_BOOKED,Analyst
+BH00048,Cash,OPS-USD-01,Brisketon Freight Inc,15013.66,Timing difference,CASH_OPS,2026-09-25,2026-09-30,TIMING_CLEARED,Auto
+BH00049,Cash,SET-EUR-02,Pellingham Advisors LLC,28406.54,Missing ledger entry,TREASURY,2026-06-16,2026-07-01,GL_ENTRY_BOOKED,Analyst
+BH00050,Cash,OPS-USD-01,Aldervane Partners LLC,11019.1,Counterparty name mismatch,CASH_OPS,2026-08-12,2026-08-18,ALIAS_ADDED,Analyst
+BH00051,Cash,SET-GBP-03,Orlavine Textiles Ltd,411.65,Missing ledger entry,TREASURY,2026-07-03,2026-07-07,GL_ENTRY_BOOKED,Analyst
+BH00052,Cash,OPS-USD-01,Quarrystone Metals Inc,1010.67,Missing ledger entry,TREASURY,2026-09-28,2026-10-01,GL_ENTRY_BOOKED,Analyst
+BH00053,Cash,OPS-USD-01,Gorsedge Capital LP,15611.83,Counterparty name mismatch,CASH_OPS,2026-09-16,2026-09-17,ALIAS_ADDED,Analyst
+BH00054,Cash,OPS-USD-01,Thistlebrook Dairy Co,14344.93,Counterparty name mismatch,CASH_OPS,2026-06-08,2026-06-10,ALIAS_ADDED,Analyst
+BH00055,Cash,SET-EUR-02,Delmarra Foods Co,4179.51,Timing difference,CASH_OPS,2026-08-21,2026-08-27,TIMING_CLEARED,Analyst
+BH00056,Cash,SET-EUR-02,Aldervane Partners LLC,7412.24,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-13,2026-08-14,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00057,Cash,OPS-USD-01,Pellingham Advisors LLC,393.35,Counterparty name mismatch,CASH_OPS,2026-09-21,2026-09-22,ALIAS_ADDED,Analyst
+BH00058,Cash,SET-GBP-03,Silvercairn Funds LP,3462.86,Settlement amount disagrees with confirm,SETTLEMENTS,2026-07-28,2026-07-29,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00059,Cash,SET-EUR-02,Jessaline Systems Inc,2653.53,Missing bank entry,CASH_OPS,2026-09-30,2026-10-06,BANK_TRACE_RESOLVED,Analyst
+BH00060,Cash,OPS-USD-01,Istrawell Insurance Co,1326.59,FX or rounding difference,FX_OPS,2026-07-15,2026-07-16,FX_ROUNDING_WRITE_OFF,Analyst
+BH00061,Positions,CUS-001,Lindqvane Pharma Ltd,6392.44,Quantity mismatch,SETTLEMENTS,2026-09-03,2026-09-09,CORPORATE_ACTION_BOOKED,Analyst
+BH00062,Cash,SET-GBP-03,Orlavine Textiles Ltd,7195.28,Missing bank entry,CASH_OPS,2026-06-15,2026-06-16,BANK_TRACE_RESOLVED,Analyst
+BH00063,Cash,SET-EUR-02,Elsworthy Paper Co,6324.34,FX or rounding difference,FX_OPS,2026-08-04,2026-08-06,FX_ROUNDING_WRITE_OFF,Analyst
+BH00064,Cash,OPS-USD-01,Brisketon Freight Inc,10948.14,Missing bank entry,CASH_OPS,2026-09-28,2026-10-09,BANK_TRACE_RESOLVED,Analyst
+BH00065,Cash,SET-GBP-03,Duskmere Aviation Ltd,3170.43,Counterparty name mismatch,CASH_OPS,2026-08-24,2026-08-25,ALIAS_ADDED,Analyst
+BH00066,Cash,SET-EUR-02,Hollinsby Retail Inc,4028.66,Missing bank entry,CASH_OPS,2026-06-15,2026-06-16,BANK_TRACE_RESOLVED,Analyst
+BH00067,Cash,OPS-USD-01,Vantrella Motors Ltd,9197.42,Missing bank entry,CASH_OPS,2026-07-06,2026-07-30,BANK_TRACE_RESOLVED,Analyst
+BH00068,Cash,OPS-USD-01,Delmarra Foods Co,2471.41,FX or rounding difference,FX_OPS,2026-06-05,2026-06-12,FX_ROUNDING_WRITE_OFF,Analyst
+BH00069,Cash,SET-EUR-02,Yarrowdale Farms LLC,98187.61,FX or rounding difference,FX_OPS,2026-08-03,2026-08-07,FX_ROUNDING_WRITE_OFF,Analyst
+BH00070,Cash,SET-GBP-03,Silvercairn Funds LP,3466.08,Counterparty name mismatch,CASH_OPS,2026-07-07,2026-07-10,ALIAS_ADDED,Analyst
+BH00071,Cash,SET-GBP-03,Hollinsby Retail Inc,12071.43,Missing bank entry,CASH_OPS,2026-06-22,2026-06-23,BANK_TRACE_RESOLVED,Analyst
+BH00072,Cash,SET-GBP-03,Wexborough Water Co,2864.81,Timing difference,CASH_OPS,2026-07-20,2026-07-27,TIMING_CLEARED,Auto
+BH00073,Cash,SET-GBP-03,Pellingham Advisors LLC,8648.44,FX or rounding difference,FX_OPS,2026-07-08,2026-07-09,FX_ROUNDING_WRITE_OFF,Analyst
+BH00074,Cash,OPS-USD-01,Marrowfield Utilities,3042.15,Timing difference,CASH_OPS,2026-08-21,2026-08-27,TIMING_CLEARED,Auto
+BH00075,Cash,SET-GBP-03,Vantrella Motors Ltd,8109.67,Counterparty name mismatch,CASH_OPS,2026-08-12,2026-08-17,ALIAS_ADDED,Analyst
+BH00076,Cash,OPS-USD-01,Elsworthy Paper Co,2058.66,Timing difference,CASH_OPS,2026-08-18,2026-08-19,TIMING_CLEARED,Analyst
+BH00077,Cash,SET-EUR-02,Brisketon Freight Inc,133.55,Timing difference,CASH_OPS,2026-06-03,2026-06-09,TIMING_CLEARED,Analyst
+BH00078,Cash,OPS-USD-01,Brisketon Freight Inc,6888.03,Missing ledger entry,TREASURY,2026-06-01,2026-06-04,GL_ENTRY_BOOKED,Analyst
+BH00079,Cash,OPS-USD-01,Nethercote Builders Inc,542.52,Missing ledger entry,TREASURY,2026-08-18,2026-08-19,GL_ENTRY_BOOKED,Analyst
+BH00080,Cash,SET-EUR-02,Delmarra Foods Co,3560.99,Missing bank entry,CASH_OPS,2026-08-28,2026-08-31,BANK_TRACE_RESOLVED,Analyst
+BH00081,Cash,OPS-USD-01,Corvenhall Software Inc,7015.01,Timing difference,CASH_OPS,2026-08-12,2026-08-13,TIMING_CLEARED,Analyst
+BH00082,Cash,SET-GBP-03,Hollinsby Retail Inc,1374.55,FX or rounding difference,FX_OPS,2026-08-10,2026-08-11,FX_ROUNDING_WRITE_OFF,Analyst
+BH00083,Cash,SET-GBP-03,Jessaline Systems Inc,1904.85,Missing ledger entry,TREASURY,2026-08-13,2026-08-19,GL_ENTRY_BOOKED,Analyst
+BH00084,Cash,SET-GBP-03,Elsworthy Paper Co,97368.96,Missing ledger entry,TREASURY,2026-08-07,2026-08-11,GL_ENTRY_BOOKED,Analyst
+BH00085,Cash,SET-EUR-02,Korvantis Media LLC,28076.01,Missing ledger entry,TREASURY,2026-06-10,2026-06-11,GL_ENTRY_BOOKED,Analyst
+BH00086,Cash,SET-EUR-02,Belcastine Mining Ltd,16624.29,Timing difference,CASH_OPS,2026-09-04,2026-09-08,TIMING_CLEARED,Auto
+BH00087,Cash,SET-GBP-03,Belcastine Mining Ltd,19572.54,FX or rounding difference,FX_OPS,2026-06-25,2026-07-01,FX_ROUNDING_WRITE_OFF,Analyst
+BH00088,Cash,SET-EUR-02,Duskmere Aviation Ltd,1179.05,Missing bank entry,CASH_OPS,2026-09-23,2026-10-05,BANK_TRACE_RESOLVED,Analyst
+BH00089,Cash,OPS-USD-01,Jessaline Systems Inc,188.54,Timing difference,CASH_OPS,2026-09-22,2026-09-25,TIMING_CLEARED,Auto
+BH00090,Cash,SET-GBP-03,Ulvercombe Telecom Inc,2402.45,Missing bank entry,CASH_OPS,2026-06-30,2026-07-01,BANK_TRACE_RESOLVED,Analyst
+BH00091,Cash,SET-EUR-02,Elsworthy Paper Co,46433.03,Timing difference,CASH_OPS,2026-09-02,2026-09-07,TIMING_CLEARED,Analyst
+BH00092,Positions,CUS-001,Brisketon Freight Inc,3762.91,Quantity mismatch,SETTLEMENTS,2026-09-24,2026-09-25,CORPORATE_ACTION_BOOKED,Analyst
+BH00093,Cash,OPS-USD-01,Vantrella Motors Ltd,37762.33,Timing difference,CASH_OPS,2026-09-17,2026-09-23,TIMING_CLEARED,Analyst
+BH00094,Cash,SET-GBP-03,Aldervane Partners LLC,4359.18,Timing difference,CASH_OPS,2026-09-09,2026-09-10,TIMING_CLEARED,Auto
+BH00095,Cash,SET-EUR-02,Thistlebrook Dairy Co,935.37,Missing bank entry,CASH_OPS,2026-08-11,2026-08-24,BANK_TRACE_RESOLVED,Analyst
+BH00096,Positions,CUS-001,Ulvercombe Telecom Inc,74754.52,Quantity mismatch,SETTLEMENTS,2026-08-19,2026-08-21,CORPORATE_ACTION_BOOKED,Analyst
+BH00097,Cash,SET-GBP-03,Fennimore Logistics Ltd,17144.08,Counterparty name mismatch,CASH_OPS,2026-09-11,2026-09-21,ALIAS_ADDED,Analyst
+BH00098,Cash,SET-EUR-02,Belcastine Mining Ltd,35787.07,Missing ledger entry,TREASURY,2026-07-15,2026-07-16,GL_ENTRY_BOOKED,Analyst
+BH00099,Cash,OPS-USD-01,Istrawell Insurance Co,705.49,Timing difference,CASH_OPS,2026-06-11,2026-06-22,TIMING_CLEARED,Auto
+BH00100,Cash,SET-GBP-03,Thistlebrook Dairy Co,1649.45,Timing difference,CASH_OPS,2026-07-23,2026-07-24,TIMING_CLEARED,Auto
+BH00101,Cash,OPS-USD-01,Rathmoor Shipping Ltd,2226.86,Missing ledger entry,TREASURY,2026-06-04,2026-06-10,GL_ENTRY_BOOKED,Analyst
+BH00102,Cash,SET-GBP-03,Istrawell Insurance Co,9997.19,Missing bank entry,CASH_OPS,2026-08-06,2026-08-10,BANK_TRACE_RESOLVED,Analyst
+BH00103,Cash,SET-EUR-02,Silvercairn Funds LP,3359.93,FX or rounding difference,FX_OPS,2026-06-19,2026-06-23,FX_ROUNDING_WRITE_OFF,Analyst
+BH00104,Positions,CUS-001,Fennimore Logistics Ltd,1418.87,Quantity mismatch,SETTLEMENTS,2026-09-25,2026-09-28,CORPORATE_ACTION_BOOKED,Analyst
+BH00105,Cash,SET-GBP-03,Nethercote Builders Inc,1565.1,FX or rounding difference,FX_OPS,2026-07-29,2026-07-30,FX_ROUNDING_WRITE_OFF,Analyst
+BH00106,Cash,SET-EUR-02,Istrawell Insurance Co,2990.46,FX or rounding difference,FX_OPS,2026-07-03,2026-07-07,FX_ROUNDING_WRITE_OFF,Analyst
+BH00107,Cash,SET-GBP-03,Quarrystone Metals Inc,1073.59,Timing difference,CASH_OPS,2026-08-28,2026-09-04,TIMING_CLEARED,Auto
+BH00108,Cash,SET-EUR-02,Orlavine Textiles Ltd,1987.51,Missing ledger entry,TREASURY,2026-07-09,2026-07-21,GL_ENTRY_BOOKED,Analyst
+BH00109,Cash,OPS-USD-01,Fennimore Logistics Ltd,37823.89,Timing difference,CASH_OPS,2026-09-18,2026-09-21,TIMING_CLEARED,Auto
+BH00110,Cash,SET-GBP-03,Ambrevor Hotels Inc,2085.71,Missing ledger entry,TREASURY,2026-07-07,2026-07-08,GL_ENTRY_BOOKED,Analyst
+BH00111,Cash,OPS-USD-01,Fennimore Logistics Ltd,16038.22,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-06,2026-08-07,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00112,Cash,SET-EUR-02,Jessaline Systems Inc,7290.21,FX or rounding difference,FX_OPS,2026-06-16,2026-06-17,FX_ROUNDING_WRITE_OFF,Analyst
+BH00113,Cash,SET-GBP-03,Vantrella Motors Ltd,1019.81,Missing ledger entry,TREASURY,2026-07-09,2026-07-22,GL_ENTRY_BOOKED,Analyst
+BH00114,Cash,OPS-USD-01,Brisketon Freight Inc,49148.95,Missing bank entry,CASH_OPS,2026-08-11,2026-08-12,BANK_TRACE_RESOLVED,Analyst
+BH00115,Cash,OPS-USD-01,Korvantis Media LLC,2315.35,Timing difference,CASH_OPS,2026-06-29,2026-06-30,TIMING_CLEARED,Auto
+BH00116,Cash,SET-GBP-03,Duskmere Aviation Ltd,12734.38,Missing ledger entry,TREASURY,2026-08-25,2026-08-31,GL_ENTRY_BOOKED,Analyst
+BH00117,Cash,OPS-USD-01,Istrawell Insurance Co,751.35,Timing difference,CASH_OPS,2026-09-01,2026-09-02,TIMING_CLEARED,Analyst
+BH00118,Cash,OPS-USD-01,Farranby Leasing LLC,47316.07,Counterparty name mismatch,CASH_OPS,2026-08-12,2026-08-13,ALIAS_ADDED,Analyst
+BH00119,Cash,SET-GBP-03,Glenhallow Brewing Co,882.89,Timing difference,CASH_OPS,2026-09-18,2026-09-25,TIMING_CLEARED,Auto
+BH00120,Cash,OPS-USD-01,Rathmoor Shipping Ltd,29295.21,Timing difference,CASH_OPS,2026-09-23,2026-09-24,TIMING_CLEARED,Analyst
+BH00121,Cash,SET-EUR-02,Embervale Energy LLC,4646.72,Timing difference,CASH_OPS,2026-07-17,2026-07-20,TIMING_CLEARED,Analyst
+BH00122,Cash,SET-GBP-03,Embervale Energy LLC,414.2,Timing difference,CASH_OPS,2026-08-27,2026-08-28,TIMING_CLEARED,Auto
+BH00123,Cash,SET-EUR-02,Korvantis Media LLC,892.99,Timing difference,CASH_OPS,2026-08-14,2026-08-21,TIMING_CLEARED,Auto
+BH00124,Cash,SET-EUR-02,Quarrystone Metals Inc,2310.1,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-08,2026-06-09,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00125,Cash,OPS-USD-01,Ulvercombe Telecom Inc,11137.7,Timing difference,CASH_OPS,2026-06-03,2026-06-05,TIMING_CLEARED,Analyst
+BH00126,Positions,CUS-001,Hollinsby Retail Inc,31984.43,Quantity mismatch,SETTLEMENTS,2026-07-09,2026-07-10,CORPORATE_ACTION_BOOKED,Analyst
+BH00127,Cash,SET-EUR-02,Aldervane Partners LLC,6549.23,Missing bank entry,CASH_OPS,2026-06-09,2026-06-10,BANK_TRACE_RESOLVED,Analyst
+BH00128,Cash,SET-GBP-03,Vantrella Motors Ltd,5214.67,Timing difference,CASH_OPS,2026-06-15,2026-06-16,TIMING_CLEARED,Auto
+BH00129,Cash,SET-EUR-02,Nethercote Builders Inc,819.56,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-04,2026-09-07,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00130,Cash,SET-EUR-02,Farranby Leasing LLC,5792.53,Missing bank entry,CASH_OPS,2026-09-30,2026-10-02,BANK_TRACE_RESOLVED,Analyst
+BH00131,Cash,OPS-USD-01,Korvantis Media LLC,7016.74,Missing ledger entry,TREASURY,2026-06-16,2026-06-17,GL_ENTRY_BOOKED,Analyst
+BH00132,Cash,SET-EUR-02,Quarrystone Metals Inc,2518.82,Timing difference,CASH_OPS,2026-08-14,2026-08-19,TIMING_CLEARED,Auto
+BH00133,Cash,SET-GBP-03,Rathmoor Shipping Ltd,24470.3,FX or rounding difference,FX_OPS,2026-07-03,2026-07-15,FX_ROUNDING_WRITE_OFF,Analyst
+BH00134,Cash,OPS-USD-01,Aldervane Partners LLC,1735.91,Missing ledger entry,TREASURY,2026-08-27,2026-08-31,GL_ENTRY_BOOKED,Analyst
+BH00135,Cash,SET-EUR-02,Jessaline Systems Inc,2649.06,FX or rounding difference,FX_OPS,2026-08-24,2026-08-28,FX_ROUNDING_WRITE_OFF,Analyst
+BH00136,Positions,CUS-001,Korvantis Media LLC,7276.65,Quantity mismatch,SETTLEMENTS,2026-09-15,2026-09-16,CORPORATE_ACTION_BOOKED,Analyst
+BH00137,Cash,SET-GBP-03,Corvenhall Software Inc,5277.31,Timing difference,CASH_OPS,2026-07-09,2026-07-14,TIMING_CLEARED,Auto
+BH00138,Cash,SET-EUR-02,Silvercairn Funds LP,3808.9,Timing difference,CASH_OPS,2026-07-29,2026-08-04,TIMING_CLEARED,Auto
+BH00139,Cash,SET-EUR-02,Vantrella Motors Ltd,10317.63,Timing difference,CASH_OPS,2026-08-06,2026-08-11,TIMING_CLEARED,Analyst
+BH00140,Cash,SET-GBP-03,Rathmoor Shipping Ltd,2055.54,Missing bank entry,CASH_OPS,2026-07-28,2026-07-30,BANK_TRACE_RESOLVED,Analyst
+BH00141,Cash,SET-EUR-02,Pellingham Advisors LLC,4089.42,Missing ledger entry,TREASURY,2026-07-31,2026-08-03,GL_ENTRY_BOOKED,Analyst
+BH00142,Cash,OPS-USD-01,Quarrystone Metals Inc,8230.37,Timing difference,CASH_OPS,2026-07-07,2026-07-14,TIMING_CLEARED,Analyst
+BH00143,Cash,OPS-USD-01,Pellingham Advisors LLC,96097.06,Missing ledger entry,TREASURY,2026-06-26,2026-07-03,GL_ENTRY_BOOKED,Analyst
+BH00144,Cash,OPS-USD-01,Caddoway Health Group,8985.33,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-27,2026-09-08,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00145,Cash,SET-GBP-03,Duskmere Aviation Ltd,5157.93,Timing difference,CASH_OPS,2026-07-08,2026-07-09,TIMING_CLEARED,Auto
+BH00146,Cash,SET-EUR-02,Istrawell Insurance Co,12611.89,Timing difference,CASH_OPS,2026-07-03,2026-07-06,TIMING_CLEARED,Analyst
+BH00147,Cash,OPS-USD-01,Marrowfield Utilities,3201.83,Missing bank entry,CASH_OPS,2026-06-02,2026-06-03,BANK_TRACE_RESOLVED,Analyst
+BH00148,Cash,OPS-USD-01,Elsworthy Paper Co,259526.14,FX or rounding difference,FX_OPS,2026-09-07,2026-09-09,FX_ROUNDING_WRITE_OFF,Analyst
+BH00149,Cash,SET-EUR-02,Marrowfield Utilities,31382.53,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-24,2026-09-28,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00150,Cash,OPS-USD-01,Hollinsby Retail Inc,28281.91,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-01,2026-06-05,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00151,Cash,OPS-USD-01,Farranby Leasing LLC,17566.15,Missing ledger entry,TREASURY,2026-06-30,2026-07-03,GL_ENTRY_BOOKED,Analyst
+BH00152,Cash,OPS-USD-01,Brisketon Freight Inc,848.93,FX or rounding difference,FX_OPS,2026-08-17,2026-08-18,FX_ROUNDING_WRITE_OFF,Analyst
+BH00153,Cash,SET-EUR-02,Thistlebrook Dairy Co,5190.85,Timing difference,CASH_OPS,2026-07-14,2026-07-23,TIMING_CLEARED,Auto
+BH00154,Cash,SET-EUR-02,Brisketon Freight Inc,31450.08,FX or rounding difference,FX_OPS,2026-06-30,2026-07-14,FX_ROUNDING_WRITE_OFF,Analyst
+BH00155,Cash,OPS-USD-01,Nethercote Builders Inc,13553.38,FX or rounding difference,FX_OPS,2026-06-29,2026-07-09,FX_ROUNDING_WRITE_OFF,Analyst
+BH00156,Cash,OPS-USD-01,Embervale Energy LLC,707.87,Timing difference,CASH_OPS,2026-07-17,2026-07-20,TIMING_CLEARED,Auto
+BH00157,Cash,SET-EUR-02,Silvercairn Funds LP,19506.22,Settlement amount disagrees with confirm,SETTLEMENTS,2026-07-23,2026-08-03,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00158,Cash,SET-GBP-03,Thistlebrook Dairy Co,10687.2,Missing ledger entry,TREASURY,2026-09-25,2026-10-05,GL_ENTRY_BOOKED,Analyst
+BH00159,Cash,SET-EUR-02,Fennimore Logistics Ltd,5557.94,Timing difference,CASH_OPS,2026-07-28,2026-07-30,TIMING_CLEARED,Analyst
+BH00160,Positions,CUS-001,Gorsedge Capital LP,51491.42,Quantity mismatch,SETTLEMENTS,2026-09-25,2026-10-02,CORPORATE_ACTION_BOOKED,Analyst
+BH00161,Cash,SET-EUR-02,Corvenhall Software Inc,17444.54,Timing difference,CASH_OPS,2026-07-07,2026-07-15,TIMING_CLEARED,Analyst
+BH00162,Cash,SET-EUR-02,Brisketon Freight Inc,445.02,Missing bank entry,CASH_OPS,2026-06-17,2026-06-18,BANK_TRACE_RESOLVED,Analyst
+BH00163,Cash,SET-GBP-03,Caddoway Health Group,790.45,FX or rounding difference,FX_OPS,2026-08-26,2026-09-04,FX_ROUNDING_WRITE_OFF,Analyst
+BH00164,Cash,OPS-USD-01,Korvantis Media LLC,11035.14,Missing ledger entry,TREASURY,2026-07-28,2026-08-04,GL_ENTRY_BOOKED,Analyst
+BH00165,Cash,SET-GBP-03,Ulvercombe Telecom Inc,16518.76,Missing bank entry,CASH_OPS,2026-07-23,2026-07-24,BANK_TRACE_RESOLVED,Analyst
+BH00166,Positions,CUS-001,Ulvercombe Telecom Inc,3735.0,Quantity mismatch,SETTLEMENTS,2026-08-20,2026-08-27,CORPORATE_ACTION_BOOKED,Analyst
+BH00167,Cash,SET-GBP-03,Corvenhall Software Inc,920.91,FX or rounding difference,FX_OPS,2026-07-03,2026-07-06,FX_ROUNDING_WRITE_OFF,Analyst
+BH00168,Cash,SET-GBP-03,Istrawell Insurance Co,9564.33,Missing bank entry,CASH_OPS,2026-08-25,2026-08-31,BANK_TRACE_RESOLVED,Analyst
+BH00169,Cash,OPS-USD-01,Jessaline Systems Inc,103190.88,FX or rounding difference,FX_OPS,2026-09-01,2026-09-02,FX_ROUNDING_WRITE_OFF,Analyst
+BH00170,Cash,SET-GBP-03,Vantrella Motors Ltd,3210.75,Counterparty name mismatch,CASH_OPS,2026-06-04,2026-06-05,ALIAS_ADDED,Analyst
+BH00171,Cash,OPS-USD-01,Jessaline Systems Inc,4602.48,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-30,2026-10-05,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00172,Cash,SET-EUR-02,Aldervane Partners LLC,379.88,FX or rounding difference,FX_OPS,2026-07-17,2026-07-20,FX_ROUNDING_WRITE_OFF,Analyst
+BH00173,Cash,SET-EUR-02,Duskmere Aviation Ltd,12618.08,FX or rounding difference,FX_OPS,2026-08-03,2026-08-10,FX_ROUNDING_WRITE_OFF,Analyst
+BH00174,Cash,SET-EUR-02,Gorsedge Capital LP,526.9,Missing ledger entry,TREASURY,2026-08-18,2026-08-19,GL_ENTRY_BOOKED,Analyst
+BH00175,Cash,OPS-USD-01,Jessaline Systems Inc,52728.51,Timing difference,CASH_OPS,2026-07-06,2026-07-07,TIMING_CLEARED,Auto
+BH00176,Cash,SET-EUR-02,Rathmoor Shipping Ltd,152337.8,FX or rounding difference,FX_OPS,2026-07-23,2026-08-04,FX_ROUNDING_WRITE_OFF,Analyst
+BH00177,Cash,OPS-USD-01,Quarrystone Metals Inc,2125.87,Timing difference,CASH_OPS,2026-06-16,2026-06-22,TIMING_CLEARED,Auto
+BH00178,Cash,OPS-USD-01,Hollinsby Retail Inc,4752.32,Counterparty name mismatch,CASH_OPS,2026-06-16,2026-06-17,ALIAS_ADDED,Analyst
+BH00179,Cash,SET-GBP-03,Duskmere Aviation Ltd,39325.66,Counterparty name mismatch,CASH_OPS,2026-07-14,2026-07-15,ALIAS_ADDED,Analyst
+BH00180,Cash,SET-GBP-03,Jessaline Systems Inc,15970.08,Counterparty name mismatch,CASH_OPS,2026-09-22,2026-10-01,ALIAS_ADDED,Analyst
+BH00181,Cash,OPS-USD-01,Belcastine Mining Ltd,143.06,FX or rounding difference,FX_OPS,2026-06-10,2026-06-11,FX_ROUNDING_WRITE_OFF,Analyst
+BH00182,Positions,CUS-001,Jessaline Systems Inc,2211.44,Quantity mismatch,SETTLEMENTS,2026-06-30,2026-07-01,CORPORATE_ACTION_BOOKED,Analyst
+BH00183,Positions,CUS-001,Lindqvane Pharma Ltd,7633.88,Quantity mismatch,SETTLEMENTS,2026-07-08,2026-07-09,CORPORATE_ACTION_BOOKED,Analyst
+BH00184,Cash,OPS-USD-01,Delmarra Foods Co,266.54,Missing bank entry,CASH_OPS,2026-06-01,2026-06-08,BANK_TRACE_RESOLVED,Analyst
+BH00185,Cash,SET-EUR-02,Yarrowdale Farms LLC,13247.89,Counterparty name mismatch,CASH_OPS,2026-09-21,2026-09-22,ALIAS_ADDED,Analyst
+BH00186,Cash,OPS-USD-01,Vantrella Motors Ltd,6479.42,Settlement amount disagrees with confirm,SETTLEMENTS,2026-07-27,2026-07-28,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00187,Cash,SET-EUR-02,Duskmere Aviation Ltd,4104.67,Counterparty name mismatch,CASH_OPS,2026-07-07,2026-07-20,ALIAS_ADDED,Analyst
+BH00188,Cash,SET-GBP-03,Quarrystone Metals Inc,4097.55,Counterparty name mismatch,CASH_OPS,2026-06-10,2026-06-11,ALIAS_ADDED,Analyst
+BH00189,Cash,SET-EUR-02,Yarrowdale Farms LLC,801.09,Timing difference,CASH_OPS,2026-07-10,2026-07-13,TIMING_CLEARED,Analyst
+BH00190,Cash,SET-EUR-02,Nethercote Builders Inc,81534.6,Missing bank entry,CASH_OPS,2026-09-11,2026-09-17,BANK_TRACE_RESOLVED,Analyst
+BH00191,Cash,OPS-USD-01,Nethercote Builders Inc,659.57,Timing difference,CASH_OPS,2026-07-27,2026-08-13,TIMING_CLEARED,Auto
+BH00192,Cash,OPS-USD-01,Korvantis Media LLC,13352.84,Timing difference,CASH_OPS,2026-06-04,2026-06-09,TIMING_CLEARED,Auto
+BH00193,Cash,SET-GBP-03,Pellingham Advisors LLC,6470.45,FX or rounding difference,FX_OPS,2026-08-14,2026-08-21,FX_ROUNDING_WRITE_OFF,Analyst
+BH00194,Cash,OPS-USD-01,Embervale Energy LLC,1853.85,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-18,2026-08-19,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00195,Cash,OPS-USD-01,Marrowfield Utilities,4922.26,Missing bank entry,CASH_OPS,2026-07-31,2026-08-05,BANK_TRACE_RESOLVED,Analyst
+BH00196,Cash,SET-GBP-03,Vantrella Motors Ltd,1356.71,Counterparty name mismatch,CASH_OPS,2026-08-31,2026-09-01,ALIAS_ADDED,Analyst
+BH00197,Cash,SET-EUR-02,Caddoway Health Group,33122.0,Timing difference,CASH_OPS,2026-09-17,2026-09-18,TIMING_CLEARED,Analyst
+BH00198,Cash,OPS-USD-01,Yarrowdale Farms LLC,1692.81,Timing difference,CASH_OPS,2026-06-25,2026-06-26,TIMING_CLEARED,Auto
+BH00199,Cash,SET-EUR-02,Rathmoor Shipping Ltd,1997.84,FX or rounding difference,FX_OPS,2026-07-24,2026-07-27,FX_ROUNDING_WRITE_OFF,Analyst
+BH00200,Cash,OPS-USD-01,Elsworthy Paper Co,15746.89,Timing difference,CASH_OPS,2026-09-14,2026-09-15,TIMING_CLEARED,Analyst
+BH00201,Cash,OPS-USD-01,Aldervane Partners LLC,1315.32,FX or rounding difference,FX_OPS,2026-06-10,2026-06-15,FX_ROUNDING_WRITE_OFF,Analyst
+BH00202,Cash,SET-GBP-03,Jessaline Systems Inc,1955.09,Counterparty name mismatch,CASH_OPS,2026-06-02,2026-06-11,ALIAS_ADDED,Analyst
+BH00203,Positions,CUS-001,Orlavine Textiles Ltd,2685.56,Quantity mismatch,SETTLEMENTS,2026-09-18,2026-09-21,CORPORATE_ACTION_BOOKED,Analyst
+BH00204,Cash,SET-GBP-03,Jessaline Systems Inc,5284.82,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-30,2026-07-09,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00205,Cash,SET-EUR-02,Yarrowdale Farms LLC,4024.77,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-30,2026-07-22,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00206,Cash,OPS-USD-01,Embervale Energy LLC,7761.68,Timing difference,CASH_OPS,2026-07-02,2026-07-07,TIMING_CLEARED,Auto
+BH00207,Cash,SET-GBP-03,Quarrystone Metals Inc,1253.63,Counterparty name mismatch,CASH_OPS,2026-06-18,2026-06-19,ALIAS_ADDED,Analyst
+BH00208,Cash,SET-GBP-03,Silvercairn Funds LP,42755.06,Counterparty name mismatch,CASH_OPS,2026-09-09,2026-09-18,ALIAS_ADDED,Analyst
+BH00209,Cash,OPS-USD-01,Zelterhorn Chemicals Ltd,98028.72,Missing bank entry,CASH_OPS,2026-06-05,2026-06-15,BANK_TRACE_RESOLVED,Analyst
+BH00210,Cash,SET-EUR-02,Istrawell Insurance Co,8014.29,Timing difference,CASH_OPS,2026-08-10,2026-08-13,TIMING_CLEARED,Auto
+BH00211,Cash,SET-EUR-02,Wexborough Water Co,5839.79,Timing difference,CASH_OPS,2026-06-22,2026-06-23,TIMING_CLEARED,Auto
+BH00212,Cash,SET-GBP-03,Marrowfield Utilities,2431.14,Timing difference,CASH_OPS,2026-09-25,2026-09-28,TIMING_CLEARED,Auto
+BH00213,Cash,SET-EUR-02,Belcastine Mining Ltd,3107.09,Missing ledger entry,TREASURY,2026-06-26,2026-07-03,GL_ENTRY_BOOKED,Analyst
+BH00214,Cash,SET-EUR-02,Nethercote Builders Inc,834.81,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-11,2026-09-18,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00215,Cash,SET-GBP-03,Hollinsby Retail Inc,6110.55,Timing difference,CASH_OPS,2026-07-20,2026-07-24,TIMING_CLEARED,Auto
+BH00216,Cash,OPS-USD-01,Caddoway Health Group,22400.61,Missing ledger entry,TREASURY,2026-06-05,2026-06-08,GL_ENTRY_BOOKED,Analyst
+BH00217,Cash,SET-GBP-03,Elsworthy Paper Co,203.93,FX or rounding difference,FX_OPS,2026-08-27,2026-09-03,FX_ROUNDING_WRITE_OFF,Analyst
+BH00218,Positions,CUS-001,Gorsedge Capital LP,2326.61,Quantity mismatch,SETTLEMENTS,2026-06-09,2026-06-11,CORPORATE_ACTION_BOOKED,Analyst
+BH00219,Cash,SET-EUR-02,Jessaline Systems Inc,3565.12,Missing bank entry,CASH_OPS,2026-09-22,2026-09-23,BANK_TRACE_RESOLVED,Analyst
+BH00220,Cash,SET-GBP-03,Thistlebrook Dairy Co,11264.54,Timing difference,CASH_OPS,2026-07-28,2026-07-30,TIMING_CLEARED,Analyst
+BH00221,Cash,SET-EUR-02,Silvercairn Funds LP,14520.6,Missing bank entry,CASH_OPS,2026-06-01,2026-06-02,BANK_TRACE_RESOLVED,Analyst
+BH00222,Cash,OPS-USD-01,Korvantis Media LLC,6833.24,Timing difference,CASH_OPS,2026-08-11,2026-08-14,TIMING_CLEARED,Analyst
+BH00223,Cash,SET-GBP-03,Brisketon Freight Inc,10794.39,FX or rounding difference,FX_OPS,2026-06-16,2026-06-17,FX_ROUNDING_WRITE_OFF,Analyst
+BH00224,Cash,OPS-USD-01,Delmarra Foods Co,101.63,Counterparty name mismatch,CASH_OPS,2026-07-08,2026-07-14,ALIAS_ADDED,Analyst
+BH00225,Cash,SET-EUR-02,Rathmoor Shipping Ltd,7514.88,FX or rounding difference,FX_OPS,2026-09-18,2026-09-21,FX_ROUNDING_WRITE_OFF,Analyst
+BH00226,Cash,OPS-USD-01,Quarrystone Metals Inc,148483.56,Counterparty name mismatch,CASH_OPS,2026-06-24,2026-07-01,ALIAS_ADDED,Analyst
+BH00227,Cash,SET-GBP-03,Quarrystone Metals Inc,3743.68,Missing ledger entry,TREASURY,2026-07-31,2026-08-18,GL_ENTRY_BOOKED,Analyst
+BH00228,Cash,SET-EUR-02,Marrowfield Utilities,5162.58,Counterparty name mismatch,CASH_OPS,2026-08-04,2026-08-06,ALIAS_ADDED,Analyst
+BH00229,Cash,SET-GBP-03,Belcastine Mining Ltd,13616.08,Missing ledger entry,TREASURY,2026-06-01,2026-06-08,GL_ENTRY_BOOKED,Analyst
+BH00230,Cash,SET-GBP-03,Brisketon Freight Inc,3647.95,Counterparty name mismatch,CASH_OPS,2026-06-12,2026-06-15,ALIAS_ADDED,Analyst
+BH00231,Cash,SET-EUR-02,Pellingham Advisors LLC,866.05,FX or rounding difference,FX_OPS,2026-07-09,2026-07-20,FX_ROUNDING_WRITE_OFF,Analyst
+BH00232,Cash,SET-EUR-02,Marrowfield Utilities,15676.04,FX or rounding difference,FX_OPS,2026-09-23,2026-09-25,FX_ROUNDING_WRITE_OFF,Analyst
+BH00233,Cash,SET-EUR-02,Fennimore Logistics Ltd,69.17,FX or rounding difference,FX_OPS,2026-06-08,2026-06-10,FX_ROUNDING_WRITE_OFF,Analyst
+BH00234,Cash,OPS-USD-01,Yarrowdale Farms LLC,7927.34,Timing difference,CASH_OPS,2026-09-29,2026-10-01,TIMING_CLEARED,Analyst
+BH00235,Cash,SET-GBP-03,Delmarra Foods Co,10641.86,Timing difference,CASH_OPS,2026-07-29,2026-08-07,TIMING_CLEARED,Auto
+BH00236,Cash,OPS-USD-01,Jessaline Systems Inc,3011.0,Timing difference,CASH_OPS,2026-07-03,2026-07-09,TIMING_CLEARED,Auto
+BH00237,Cash,SET-GBP-03,Caddoway Health Group,3896.99,Timing difference,CASH_OPS,2026-09-21,2026-09-22,TIMING_CLEARED,Auto
+BH00238,Cash,SET-EUR-02,Jessaline Systems Inc,3968.67,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-04,2026-09-10,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00239,Cash,OPS-USD-01,Jessaline Systems Inc,6102.33,Missing ledger entry,TREASURY,2026-07-21,2026-07-22,GL_ENTRY_BOOKED,Analyst
+BH00240,Cash,SET-EUR-02,Lindqvane Pharma Ltd,4269.37,Missing ledger entry,TREASURY,2026-08-21,2026-08-24,GL_ENTRY_BOOKED,Analyst
+BH00241,Cash,OPS-USD-01,Delmarra Foods Co,7578.19,Missing ledger entry,TREASURY,2026-09-09,2026-10-21,GL_ENTRY_BOOKED,Analyst
+BH00242,Cash,SET-EUR-02,Delmarra Foods Co,946.43,Timing difference,CASH_OPS,2026-07-27,2026-07-28,TIMING_CLEARED,Analyst
+BH00243,Cash,SET-EUR-02,Glenhallow Brewing Co,4222.92,Timing difference,CASH_OPS,2026-06-29,2026-07-01,TIMING_CLEARED,Analyst
+BH00244,Positions,CUS-001,Marrowfield Utilities,32021.6,Quantity mismatch,SETTLEMENTS,2026-08-27,2026-08-28,CORPORATE_ACTION_BOOKED,Analyst
+BH00245,Cash,SET-GBP-03,Ulvercombe Telecom Inc,29995.01,Timing difference,CASH_OPS,2026-07-31,2026-08-04,TIMING_CLEARED,Auto
+BH00246,Cash,OPS-USD-01,Brisketon Freight Inc,1035.22,Missing bank entry,CASH_OPS,2026-09-16,2026-09-22,BANK_TRACE_RESOLVED,Analyst
+BH00247,Cash,SET-EUR-02,Hollinsby Retail Inc,14721.09,Missing ledger entry,TREASURY,2026-06-10,2026-06-23,GL_ENTRY_BOOKED,Analyst
+BH00248,Cash,SET-GBP-03,Belcastine Mining Ltd,512.93,Timing difference,CASH_OPS,2026-08-10,2026-08-11,TIMING_CLEARED,Analyst
+BH00249,Cash,SET-EUR-02,Silvercairn Funds LP,672.21,Timing difference,CASH_OPS,2026-07-10,2026-07-15,TIMING_CLEARED,Auto
+BH00250,Cash,SET-GBP-03,Hollinsby Retail Inc,710.99,FX or rounding difference,FX_OPS,2026-09-15,2026-09-16,FX_ROUNDING_WRITE_OFF,Analyst
+BH00251,Cash,SET-GBP-03,Duskmere Aviation Ltd,15305.82,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-04,2026-06-05,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00252,Cash,OPS-USD-01,Brisketon Freight Inc,1718.89,Settlement amount disagrees with confirm,SETTLEMENTS,2026-06-17,2026-06-18,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00253,Cash,SET-EUR-02,Lindqvane Pharma Ltd,4782.97,Counterparty name mismatch,CASH_OPS,2026-07-02,2026-07-07,ALIAS_ADDED,Analyst
+BH00254,Cash,SET-EUR-02,Yarrowdale Farms LLC,306.53,Timing difference,CASH_OPS,2026-08-28,2026-09-10,TIMING_CLEARED,Auto
+BH00255,Cash,SET-GBP-03,Jessaline Systems Inc,431.08,FX or rounding difference,FX_OPS,2026-06-19,2026-06-22,FX_ROUNDING_WRITE_OFF,Analyst
+BH00256,Cash,SET-EUR-02,Caddoway Health Group,1083.34,Counterparty name mismatch,CASH_OPS,2026-06-10,2026-06-16,ALIAS_ADDED,Analyst
+BH00257,Cash,SET-GBP-03,Lindqvane Pharma Ltd,3539.84,FX or rounding difference,FX_OPS,2026-07-07,2026-07-09,FX_ROUNDING_WRITE_OFF,Analyst
+BH00258,Cash,SET-EUR-02,Pellingham Advisors LLC,1587.59,Timing difference,CASH_OPS,2026-08-26,2026-09-03,TIMING_CLEARED,Auto
+BH00259,Cash,SET-EUR-02,Rathmoor Shipping Ltd,1007.27,FX or rounding difference,FX_OPS,2026-06-12,2026-06-16,FX_ROUNDING_WRITE_OFF,Analyst
+BH00260,Cash,OPS-USD-01,Quarrystone Metals Inc,255.97,Timing difference,CASH_OPS,2026-09-30,2026-10-01,TIMING_CLEARED,Auto
+BH00261,Cash,SET-EUR-02,Caddoway Health Group,9541.48,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-25,2026-08-26,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00262,Cash,OPS-USD-01,Zelterhorn Chemicals Ltd,631.82,FX or rounding difference,FX_OPS,2026-07-29,2026-08-05,FX_ROUNDING_WRITE_OFF,Analyst
+BH00263,Cash,SET-GBP-03,Gorsedge Capital LP,2085.56,Missing ledger entry,TREASURY,2026-09-29,2026-10-09,GL_ENTRY_BOOKED,Analyst
+BH00264,Cash,OPS-USD-01,Vantrella Motors Ltd,14520.95,Missing ledger entry,TREASURY,2026-09-17,2026-09-29,GL_ENTRY_BOOKED,Analyst
+BH00265,Cash,SET-GBP-03,Embervale Energy LLC,11723.4,Missing ledger entry,TREASURY,2026-07-24,2026-07-29,GL_ENTRY_BOOKED,Analyst
+BH00266,Cash,SET-GBP-03,Marrowfield Utilities,2736.24,Timing difference,CASH_OPS,2026-07-28,2026-08-05,TIMING_CLEARED,Auto
+BH00267,Cash,SET-GBP-03,Hollinsby Retail Inc,9930.94,Timing difference,CASH_OPS,2026-08-07,2026-08-13,TIMING_CLEARED,Auto
+BH00268,Cash,SET-EUR-02,Thistlebrook Dairy Co,3249.37,Counterparty name mismatch,CASH_OPS,2026-06-24,2026-07-21,ALIAS_ADDED,Analyst
+BH00269,Cash,OPS-USD-01,Orlavine Textiles Ltd,758.08,FX or rounding difference,FX_OPS,2026-07-01,2026-07-15,FX_ROUNDING_WRITE_OFF,Analyst
+BH00270,Cash,SET-EUR-02,Embervale Energy LLC,2168.52,Timing difference,CASH_OPS,2026-09-03,2026-09-07,TIMING_CLEARED,Auto
+BH00271,Cash,SET-GBP-03,Hollinsby Retail Inc,26016.74,Counterparty name mismatch,CASH_OPS,2026-08-24,2026-09-01,ALIAS_ADDED,Analyst
+BH00272,Cash,SET-GBP-03,Korvantis Media LLC,15595.56,Missing bank entry,CASH_OPS,2026-06-30,2026-07-01,BANK_TRACE_RESOLVED,Analyst
+BH00273,Cash,OPS-USD-01,Yarrowdale Farms LLC,8850.76,Timing difference,CASH_OPS,2026-06-15,2026-06-16,TIMING_CLEARED,Analyst
+BH00274,Cash,SET-GBP-03,Ambrevor Hotels Inc,4976.03,Missing bank entry,CASH_OPS,2026-06-04,2026-06-12,BANK_TRACE_RESOLVED,Analyst
+BH00275,Cash,SET-EUR-02,Silvercairn Funds LP,6128.53,Timing difference,CASH_OPS,2026-09-24,2026-10-08,TIMING_CLEARED,Analyst
+BH00276,Cash,OPS-USD-01,Ulvercombe Telecom Inc,2874.97,Missing bank entry,CASH_OPS,2026-09-30,2026-10-07,BANK_TRACE_RESOLVED,Analyst
+BH00277,Cash,SET-GBP-03,Brisketon Freight Inc,13650.14,Missing bank entry,CASH_OPS,2026-08-24,2026-08-25,BANK_TRACE_RESOLVED,Analyst
+BH00278,Cash,SET-EUR-02,Corvenhall Software Inc,10429.24,Missing ledger entry,TREASURY,2026-09-29,2026-09-30,GL_ENTRY_BOOKED,Analyst
+BH00279,Cash,SET-GBP-03,Elsworthy Paper Co,7441.44,Missing bank entry,CASH_OPS,2026-06-30,2026-07-01,BANK_TRACE_RESOLVED,Analyst
+BH00280,Cash,SET-GBP-03,Embervale Energy LLC,3397.7,Timing difference,CASH_OPS,2026-07-03,2026-07-06,TIMING_CLEARED,Auto
+BH00281,Cash,SET-EUR-02,Nethercote Builders Inc,3851.95,Timing difference,CASH_OPS,2026-08-18,2026-08-27,TIMING_CLEARED,Analyst
+BH00282,Cash,OPS-USD-01,Brisketon Freight Inc,32330.38,Timing difference,CASH_OPS,2026-07-10,2026-07-13,TIMING_CLEARED,Auto
+BH00283,Cash,SET-GBP-03,Farranby Leasing LLC,2723.53,Timing difference,CASH_OPS,2026-09-23,2026-10-01,TIMING_CLEARED,Analyst
+BH00284,Cash,OPS-USD-01,Lindqvane Pharma Ltd,17030.81,FX or rounding difference,FX_OPS,2026-08-12,2026-08-14,FX_ROUNDING_WRITE_OFF,Analyst
+BH00285,Cash,OPS-USD-01,Corvenhall Software Inc,40293.94,Missing bank entry,CASH_OPS,2026-08-11,2026-08-13,BANK_TRACE_RESOLVED,Analyst
+BH00286,Cash,OPS-USD-01,Caddoway Health Group,129.19,Missing ledger entry,TREASURY,2026-06-19,2026-06-22,GL_ENTRY_BOOKED,Analyst
+BH00287,Cash,SET-EUR-02,Silvercairn Funds LP,2529.73,Missing bank entry,CASH_OPS,2026-09-14,2026-09-17,BANK_TRACE_RESOLVED,Analyst
+BH00288,Cash,OPS-USD-01,Duskmere Aviation Ltd,821.08,FX or rounding difference,FX_OPS,2026-08-19,2026-08-21,FX_ROUNDING_WRITE_OFF,Analyst
+BH00289,Cash,SET-EUR-02,Ulvercombe Telecom Inc,8230.14,Timing difference,CASH_OPS,2026-06-09,2026-06-16,TIMING_CLEARED,Analyst
+BH00290,Cash,SET-EUR-02,Corvenhall Software Inc,131350.08,Counterparty name mismatch,CASH_OPS,2026-08-12,2026-08-13,ALIAS_ADDED,Analyst
+BH00291,Cash,SET-GBP-03,Aldervane Partners LLC,3002.84,Missing bank entry,CASH_OPS,2026-08-26,2026-08-27,BANK_TRACE_RESOLVED,Analyst
+BH00292,Cash,SET-EUR-02,Thistlebrook Dairy Co,2157.9,Timing difference,CASH_OPS,2026-07-07,2026-07-22,TIMING_CLEARED,Analyst
+BH00293,Cash,OPS-USD-01,Wexborough Water Co,227.22,Missing bank entry,CASH_OPS,2026-06-12,2026-06-17,BANK_TRACE_RESOLVED,Analyst
+BH00294,Cash,SET-EUR-02,Embervale Energy LLC,208.91,Missing bank entry,CASH_OPS,2026-09-21,2026-09-25,BANK_TRACE_RESOLVED,Analyst
+BH00295,Cash,SET-EUR-02,Caddoway Health Group,373.75,FX or rounding difference,FX_OPS,2026-07-31,2026-08-03,FX_ROUNDING_WRITE_OFF,Analyst
+BH00296,Positions,CUS-001,Nethercote Builders Inc,618.63,Quantity mismatch,SETTLEMENTS,2026-09-22,2026-09-25,CORPORATE_ACTION_BOOKED,Analyst
+BH00297,Cash,SET-GBP-03,Vantrella Motors Ltd,2556.63,Timing difference,CASH_OPS,2026-07-23,2026-07-30,TIMING_CLEARED,Auto
+BH00298,Cash,OPS-USD-01,Embervale Energy LLC,3727.14,Missing bank entry,CASH_OPS,2026-08-17,2026-08-27,BANK_TRACE_RESOLVED,Analyst
+BH00299,Cash,SET-GBP-03,Yarrowdale Farms LLC,1968.35,Timing difference,CASH_OPS,2026-06-03,2026-06-08,TIMING_CLEARED,Auto
+BH00300,Cash,SET-GBP-03,Jessaline Systems Inc,1635.74,Counterparty name mismatch,CASH_OPS,2026-06-11,2026-06-12,ALIAS_ADDED,Analyst
+BH00301,Cash,SET-EUR-02,Pellingham Advisors LLC,7127.36,FX or rounding difference,FX_OPS,2026-09-02,2026-09-15,FX_ROUNDING_WRITE_OFF,Analyst
+BH00302,Cash,SET-GBP-03,Corvenhall Software Inc,58.66,Missing ledger entry,TREASURY,2026-06-01,2026-06-04,GL_ENTRY_BOOKED,Analyst
+BH00303,Cash,SET-GBP-03,Pellingham Advisors LLC,8851.83,Missing bank entry,CASH_OPS,2026-08-26,2026-09-08,BANK_TRACE_RESOLVED,Analyst
+BH00304,Positions,CUS-001,Fennimore Logistics Ltd,442.41,Quantity mismatch,SETTLEMENTS,2026-06-25,2026-07-20,CORPORATE_ACTION_BOOKED,Analyst
+BH00305,Cash,SET-EUR-02,Belcastine Mining Ltd,6507.06,Timing difference,CASH_OPS,2026-07-07,2026-07-10,TIMING_CLEARED,Auto
+BH00306,Cash,SET-EUR-02,Delmarra Foods Co,530.68,FX or rounding difference,FX_OPS,2026-07-15,2026-07-20,FX_ROUNDING_WRITE_OFF,Analyst
+BH00307,Cash,SET-GBP-03,Lindqvane Pharma Ltd,32069.65,Timing difference,CASH_OPS,2026-08-13,2026-09-17,TIMING_CLEARED,Auto
+BH00308,Cash,SET-EUR-02,Glenhallow Brewing Co,1222.07,Missing bank entry,CASH_OPS,2026-07-30,2026-08-07,BANK_TRACE_RESOLVED,Analyst
+BH00309,Cash,OPS-USD-01,Belcastine Mining Ltd,3113.11,Counterparty name mismatch,CASH_OPS,2026-07-15,2026-07-16,ALIAS_ADDED,Analyst
+BH00310,Cash,SET-EUR-02,Caddoway Health Group,14452.67,Timing difference,CASH_OPS,2026-08-13,2026-08-18,TIMING_CLEARED,Analyst
+BH00311,Cash,SET-EUR-02,Zelterhorn Chemicals Ltd,1785.39,Timing difference,CASH_OPS,2026-07-16,2026-07-17,TIMING_CLEARED,Auto
+BH00312,Cash,SET-EUR-02,Zelterhorn Chemicals Ltd,931.65,Settlement amount disagrees with confirm,SETTLEMENTS,2026-09-16,2026-09-17,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00313,Cash,SET-EUR-02,Pellingham Advisors LLC,3846.16,Counterparty name mismatch,CASH_OPS,2026-07-27,2026-07-28,ALIAS_ADDED,Analyst
+BH00314,Cash,OPS-USD-01,Orlavine Textiles Ltd,13902.45,Missing bank entry,CASH_OPS,2026-06-26,2026-07-07,BANK_TRACE_RESOLVED,Analyst
+BH00315,Cash,OPS-USD-01,Orlavine Textiles Ltd,3666.44,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-18,2026-08-19,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00316,Cash,SET-GBP-03,Ambrevor Hotels Inc,12515.37,Timing difference,CASH_OPS,2026-07-01,2026-07-03,TIMING_CLEARED,Analyst
+BH00317,Cash,SET-EUR-02,Silvercairn Funds LP,9409.47,Missing bank entry,CASH_OPS,2026-06-10,2026-06-11,BANK_TRACE_RESOLVED,Analyst
+BH00318,Cash,SET-EUR-02,Delmarra Foods Co,13869.31,Missing bank entry,CASH_OPS,2026-07-01,2026-07-23,BANK_TRACE_RESOLVED,Analyst
+BH00319,Cash,SET-GBP-03,Quarrystone Metals Inc,12463.04,FX or rounding difference,FX_OPS,2026-09-14,2026-09-16,FX_ROUNDING_WRITE_OFF,Analyst
+BH00320,Cash,SET-EUR-02,Farranby Leasing LLC,3371.86,Timing difference,CASH_OPS,2026-09-23,2026-09-24,TIMING_CLEARED,Auto
+BH00321,Cash,OPS-USD-01,Vantrella Motors Ltd,32560.4,Timing difference,CASH_OPS,2026-06-02,2026-06-03,TIMING_CLEARED,Analyst
+BH00322,Cash,SET-EUR-02,Quarrystone Metals Inc,434.63,FX or rounding difference,FX_OPS,2026-08-06,2026-08-18,FX_ROUNDING_WRITE_OFF,Analyst
+BH00323,Cash,SET-GBP-03,Zelterhorn Chemicals Ltd,9293.8,Timing difference,CASH_OPS,2026-09-14,2026-09-21,TIMING_CLEARED,Analyst
+BH00324,Cash,OPS-USD-01,Marrowfield Utilities,15703.46,Missing ledger entry,TREASURY,2026-06-10,2026-06-11,GL_ENTRY_BOOKED,Analyst
+BH00325,Cash,SET-EUR-02,Hollinsby Retail Inc,1314.36,Counterparty name mismatch,CASH_OPS,2026-09-03,2026-09-04,ALIAS_ADDED,Analyst
+BH00326,Cash,SET-GBP-03,Vantrella Motors Ltd,503.55,Timing difference,CASH_OPS,2026-07-10,2026-07-17,TIMING_CLEARED,Auto
+BH00327,Cash,OPS-USD-01,Belcastine Mining Ltd,661.87,Counterparty name mismatch,CASH_OPS,2026-06-25,2026-06-30,ALIAS_ADDED,Analyst
+BH00328,Cash,SET-EUR-02,Fennimore Logistics Ltd,6321.59,FX or rounding difference,FX_OPS,2026-09-08,2026-09-09,FX_ROUNDING_WRITE_OFF,Analyst
+BH00329,Cash,OPS-USD-01,Brisketon Freight Inc,2945.65,Missing ledger entry,TREASURY,2026-09-08,2026-09-25,GL_ENTRY_BOOKED,Analyst
+BH00330,Cash,SET-GBP-03,Pellingham Advisors LLC,3037.15,Missing ledger entry,TREASURY,2026-06-05,2026-06-10,GL_ENTRY_BOOKED,Analyst
+BH00331,Cash,SET-GBP-03,Thistlebrook Dairy Co,459.24,Missing ledger entry,TREASURY,2026-06-29,2026-07-13,GL_ENTRY_BOOKED,Analyst
+BH00332,Cash,SET-GBP-03,Farranby Leasing LLC,17400.92,Timing difference,CASH_OPS,2026-08-05,2026-08-06,TIMING_CLEARED,Auto
+BH00333,Cash,SET-EUR-02,Aldervane Partners LLC,21202.37,Timing difference,CASH_OPS,2026-06-03,2026-06-04,TIMING_CLEARED,Auto
+BH00334,Cash,OPS-USD-01,Brisketon Freight Inc,3486.48,Timing difference,CASH_OPS,2026-07-30,2026-08-24,TIMING_CLEARED,Analyst
+BH00335,Positions,CUS-001,Ambrevor Hotels Inc,3282.2,Quantity mismatch,SETTLEMENTS,2026-09-04,2026-09-07,CORPORATE_ACTION_BOOKED,Analyst
+BH00336,Cash,OPS-USD-01,Jessaline Systems Inc,3193.32,FX or rounding difference,FX_OPS,2026-08-18,2026-08-19,FX_ROUNDING_WRITE_OFF,Analyst
+BH00337,Cash,SET-EUR-02,Marrowfield Utilities,414.4,Timing difference,CASH_OPS,2026-09-21,2026-09-22,TIMING_CLEARED,Auto
+BH00338,Cash,SET-GBP-03,Corvenhall Software Inc,74.48,Missing bank entry,CASH_OPS,2026-07-16,2026-07-29,BANK_TRACE_RESOLVED,Analyst
+BH00339,Cash,OPS-USD-01,Hollinsby Retail Inc,717.32,Counterparty name mismatch,CASH_OPS,2026-08-26,2026-08-27,ALIAS_ADDED,Analyst
+BH00340,Cash,OPS-USD-01,Ambrevor Hotels Inc,870.42,Missing ledger entry,TREASURY,2026-08-25,2026-08-26,GL_ENTRY_BOOKED,Analyst
+BH00341,Cash,SET-EUR-02,Belcastine Mining Ltd,1884.74,Timing difference,CASH_OPS,2026-08-06,2026-08-07,TIMING_CLEARED,Analyst
+BH00342,Cash,SET-EUR-02,Corvenhall Software Inc,1197.11,Missing bank entry,CASH_OPS,2026-07-16,2026-07-20,BANK_TRACE_RESOLVED,Analyst
+BH00343,Cash,OPS-USD-01,Korvantis Media LLC,756.12,Missing bank entry,CASH_OPS,2026-08-05,2026-08-06,BANK_TRACE_RESOLVED,Analyst
+BH00344,Cash,OPS-USD-01,Ambrevor Hotels Inc,1846.75,Missing ledger entry,TREASURY,2026-08-18,2026-08-24,GL_ENTRY_BOOKED,Analyst
+BH00345,Cash,SET-GBP-03,Vantrella Motors Ltd,4047.7,Timing difference,CASH_OPS,2026-09-22,2026-09-23,TIMING_CLEARED,Analyst
+BH00346,Cash,SET-GBP-03,Yarrowdale Farms LLC,1299.51,Missing bank entry,CASH_OPS,2026-08-05,2026-08-06,BANK_TRACE_RESOLVED,Analyst
+BH00347,Cash,OPS-USD-01,Farranby Leasing LLC,2555.4,Settlement amount disagrees with confirm,SETTLEMENTS,2026-08-07,2026-08-18,GL_CORRECTED_TO_CONFIRM,Analyst
+BH00348,Cash,SET-GBP-03,Belcastine Mining Ltd,9234.72,FX or rounding difference,FX_OPS,2026-07-13,2026-07-24,FX_ROUNDING_WRITE_OFF,Analyst
+BH00349,Cash,SET-GBP-03,Fennimore Logistics Ltd,797.48,FX or rounding difference,FX_OPS,2026-08-06,2026-08-07,FX_ROUNDING_WRITE_OFF,Analyst
+BH00350,Cash,SET-GBP-03,Wexborough Water Co,12741.07,Timing difference,CASH_OPS,2026-09-15,2026-09-21,TIMING_CLEARED,Auto
+BH00351,Cash,SET-GBP-03,Vantrella Motors Ltd,281.48,Missing bank entry,CASH_OPS,2026-07-08,2026-07-09,BANK_TRACE_RESOLVED,Analyst
+BH00352,Cash,OPS-USD-01,Elsworthy Paper Co,3413.44,Missing ledger entry,TREASURY,2026-09-22,2026-09-28,GL_ENTRY_BOOKED,Analyst
+BH00353,Cash,SET-GBP-03,Glenhallow Brewing Co,18513.94,Timing difference,CASH_OPS,2026-09-22,2026-09-24,TIMING_CLEARED,Auto
+BH00354,Cash,SET-GBP-03,Embervale Energy LLC,132893.66,Timing difference,CASH_OPS,2026-06-05,2026-06-17,TIMING_CLEARED,Analyst
+BH00355,Positions,CUS-001,Glenhallow Brewing Co,47487.35,Quantity mismatch,SETTLEMENTS,2026-09-21,2026-09-22,CORPORATE_ACTION_BOOKED,Analyst
+BH00356,Cash,OPS-USD-01,Hollinsby Retail Inc,502.0,FX or rounding difference,FX_OPS,2026-07-07,2026-07-13,FX_ROUNDING_WRITE_OFF,Analyst
+BH00357,Cash,OPS-USD-01,Orlavine Textiles Ltd,6088.25,FX or rounding difference,FX_OPS,2026-08-04,2026-08-05,FX_ROUNDING_WRITE_OFF,Analyst
+BH00358,Cash,SET-GBP-03,Rathmoor Shipping Ltd,8177.42,Counterparty name mismatch,CASH_OPS,2026-08-07,2026-08-19,ALIAS_ADDED,Analyst
+BH00359,Cash,SET-GBP-03,Marrowfield Utilities,8122.09,FX or rounding difference,FX_OPS,2026-08-17,2026-08-19,FX_ROUNDING_WRITE_OFF,Analyst
+BH00360,Cash,SET-GBP-03,Hollinsby Retail Inc,537.58,FX or rounding difference,FX_OPS,2026-06-26,2026-06-30,FX_ROUNDING_WRITE_OFF,Analyst
+BH00361,Cash,OPS-USD-01,Ambrevor Hotels Inc,31393.18,Missing ledger entry,TREASURY,2026-07-27,2026-07-30,GL_ENTRY_BOOKED,Analyst
+BH00362,Cash,SET-EUR-02,Embervale Energy LLC,1350.18,Missing bank entry,CASH_OPS,2026-08-10,2026-08-11,BANK_TRACE_RESOLVED,Analyst
+BH00363,Cash,OPS-USD-01,Yarrowdale Farms LLC,2252.75,Missing ledger entry,TREASURY,2026-07-01,2026-07-07,GL_ENTRY_BOOKED,Analyst
+BH00364,Cash,SET-GBP-03,Brisketon Freight Inc,110044.18,Timing difference,CASH_OPS,2026-09-23,2026-10-07,TIMING_CLEARED,Auto
+BH00365,Cash,OPS-USD-01,Jessaline Systems Inc,2642.47,Counterparty name mismatch,CASH_OPS,2026-06-08,2026-06-12,ALIAS_ADDED,Analyst
+BH00366,Cash,SET-EUR-02,Silvercairn Funds LP,9357.49,Counterparty name mismatch,CASH_OPS,2026-09-24,2026-09-25,ALIAS_ADDED,Analyst
+BH00367,Cash,SET-EUR-02,Ambrevor Hotels Inc,16042.4,Timing difference,CASH_OPS,2026-06-17,2026-06-18,TIMING_CLEARED,Auto
+BH00368,Cash,SET-EUR-02,Pellingham Advisors LLC,2639.0,FX or rounding difference,FX_OPS,2026-08-20,2026-08-21,FX_ROUNDING_WRITE_OFF,Analyst
+BH00369,Cash,OPS-USD-01,Duskmere Aviation Ltd,1636.56,Missing bank entry,CASH_OPS,2026-07-24,2026-07-30,BANK_TRACE_RESOLVED,Analyst
+BH00370,Cash,SET-EUR-02,Pellingham Advisors LLC,1912.52,Counterparty name mismatch,CASH_OPS,2026-06-15,2026-06-29,ALIAS_ADDED,Analyst
+BH00371,Cash,SET-EUR-02,Hollinsby Retail Inc,12525.36,Missing ledger entry,TREASURY,2026-06-10,2026-06-11,GL_ENTRY_BOOKED,Analyst
+BH00372,Cash,OPS-USD-01,Silvercairn Funds LP,560.91,Counterparty name mismatch,CASH_OPS,2026-07-30,2026-07-31,ALIAS_ADDED,Analyst
+BH00373,Cash,SET-GBP-03,Yarrowdale Farms LLC,2159.96,FX or rounding difference,FX_OPS,2026-08-27,2026-09-01,FX_ROUNDING_WRITE_OFF,Analyst
+BH00374,Cash,SET-GBP-03,Marrowfield Utilities,161052.44,Timing difference,CASH_OPS,2026-06-15,2026-06-17,TIMING_CLEARED,Analyst
+BH00375,Cash,SET-EUR-02,Yarrowdale Farms LLC,1533.41,Timing difference,CASH_OPS,2026-09-30,2026-10-01,TIMING_CLEARED,Analyst
+BH00376,Cash,SET-EUR-02,Gorsedge Capital LP,1203.95,FX or rounding difference,FX_OPS,2026-09-17,2026-09-18,FX_ROUNDING_WRITE_OFF,Analyst
+BH00377,Cash,SET-GBP-03,Embervale Energy LLC,7962.94,Counterparty name mismatch,CASH_OPS,2026-06-12,2026-06-15,ALIAS_ADDED,Analyst
+BH00378,Cash,OPS-USD-01,Hollinsby Retail Inc,1420.99,FX or rounding difference,FX_OPS,2026-07-24,2026-07-27,FX_ROUNDING_WRITE_OFF,Analyst
+BH00379,Cash,OPS-USD-01,Zelterhorn Chemicals Ltd,7106.54,Missing ledger entry,TREASURY,2026-07-28,2026-08-04,GL_ENTRY_BOOKED,Analyst
+BH00380,Cash,SET-GBP-03,Ulvercombe Telecom Inc,861.16,Missing bank entry,CASH_OPS,2026-08-11,2026-08-13,BANK_TRACE_RESOLVED,Analyst
+BH90001,Cash,OPS-USD-01,Harrowgate Clearing Ltd,1250000.0,Timing difference,CASH_OPS,2026-06-30,2026-07-01,TIMING_CLEARED,Analyst
+BH90002,Cash,OPS-USD-01,Harrowgate Clearing Ltd,1250000.0,Timing difference,CASH_OPS,2026-07-31,2026-08-03,TIMING_CLEARED,Analyst
+BH90003,Cash,OPS-USD-01,Harrowgate Clearing Ltd,1250000.0,Timing difference,CASH_OPS,2026-08-31,2026-09-01,TIMING_CLEARED,Analyst
+BH90004,Cash,OPS-USD-01,Harrowgate Clearing Ltd,1250000.0,Timing difference,CASH_OPS,2026-09-30,2026-10-01,TIMING_CLEARED,Analyst
+BH91001,Cash,OPS-USD-01,Quillmere Asset Partners,0.71,FX or rounding difference,FX_OPS,2026-08-18,2026-08-19,FX_ROUNDING_WRITE_OFF,Analyst
+BH91002,Cash,OPS-USD-01,Quillmere Asset Partners,0.58,FX or rounding difference,FX_OPS,2026-09-15,2026-09-16,FX_ROUNDING_WRITE_OFF,Analyst
+BH92001,Cash,OPS-USD-01,Brennick Ridge Capital LLC,118000.0,Counterparty name mismatch,CASH_OPS,2026-09-08,2026-09-10,ALIAS_ADDED,Analyst

@@ -1,0 +1,5 @@
+ACCOUNT_ID,NAME,CURRENCY,KIND
+OPS-USD-01,USD operating account,USD,Cash
+SET-EUR-02,EUR settlement account,EUR,Cash
+SET-GBP-03,GBP settlement account,GBP,Cash
+CUS-001,Custody account,USD,Custody

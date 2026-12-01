@@ -1,0 +1,7 @@
+LINE_ID,EVENT_DATE,ACTOR,ACTION,TEAM_ID,NOTE
+BL002308,2026-09-21,Recon run,OPENED,CASH_OPS,Opened: incoming wire with no matching ledger entry
+BL002308,2026-09-25,Dana Whitlock,REASSIGNED,SETTLEMENTS,Looks like a trade-related receipt; sending to Settlements
+BL002308,2026-10-02,Ravi Anand,REASSIGNED,CASH_OPS,No trade found for this reference; back to Cash Operations
+BL002308,2026-10-08,Dana Whitlock,REASSIGNED,SETTLEMENTS,Remitter is not a client we settle for; returning to Settlements
+BL002308,2026-10-15,Ravi Anand,REASSIGNED,CASH_OPS,Settlements has no open trades with this remitter; returning to Cash Operations
+BL002308,2026-10-20,Dana Whitlock,REASSIGNED,SETTLEMENTS,Not a settlement item; reassigned to Settlements for review
