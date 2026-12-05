@@ -37,7 +37,7 @@
     --surface-2: #1f2140;
     --text: #ecedf7;
     --text-2: #b6b9d2;
-    --muted: #8d91b0;
+    --muted: #9397b6;
     --border: #2c2f52;
     --ink: #a39dff;
     --ink-soft: #25245a;
@@ -100,6 +100,7 @@
   .btn:focus-visible, a:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible, [role="radio"]:focus-visible {
     outline: 2px solid var(--ink); outline-offset: 2px; }
   .field { border: 1px solid var(--border); background: var(--paper); border-radius: 8px; padding: 7px 9px; font-size: 14px; width: 100%; color: var(--text); font-family: inherit; }
+  .field::placeholder { color: var(--muted); opacity: 1; }
 
   .seg { display: inline-flex; padding: 3px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--border); }
   .seg button { padding: 5px 11px; border-radius: 7px; font-size: 13px; font-weight: 600; color: var(--text-2); cursor: pointer; font-variant-numeric: tabular-nums; }

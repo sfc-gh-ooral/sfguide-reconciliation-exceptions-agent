@@ -115,11 +115,11 @@ export default function MatchingPage() {
       <div className="grid lg:grid-cols-2 gap-4">
         <Card title="Lowest-scoring fuzzy matches" sub="The names that only matched because the threshold allowed them" right={<PoweredBy>JAROWINKLER_SIMILARITY · EDITDISTANCE</PoweredBy>}>
           <div className="overflow-x-auto relative">
-            <table className="data-table">
+            <table className="data-table [&_th]:whitespace-normal">
               <thead><tr><th>Ledger name</th><th>Statement text</th><th className="text-right">Score</th><th className="text-right">Edits</th></tr></thead>
               <tbody>
                 {m.fuzzyExamples.map((f, i) => (
-                  <tr key={i}><td>{f.GL_CPTY}</td><td className="mono text-xs">{f.BANK_CPTY}</td><td className="num text-right tabular">{f.SIM}</td><td className="num text-right tabular">{f.EDIT}</td></tr>
+                  <tr key={i}><td>{f.GL_CPTY}</td><td className="mono text-xs [overflow-wrap:anywhere]">{f.BANK_CPTY}</td><td className="num text-right tabular">{f.SIM}</td><td className="num text-right tabular">{f.EDIT}</td></tr>
                 ))}
                 {!m.fuzzyExamples.length && <tr><td colSpan={4} className="muted">No fuzzy matches at this threshold.</td></tr>}
               </tbody>

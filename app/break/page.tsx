@@ -162,7 +162,16 @@ function Detail({ d, onChange }: { d: BreakDetail; onChange: () => void }) {
 
           {d.similar.length > 0 && (
             <Card title="Similar resolved breaks" sub="Same counterparty first, then same type">
-              <div className="overflow-x-auto relative">
+              <ul className="md:hidden divide-y text-sm" style={{ borderColor: 'var(--border)' }}>
+                {d.similar.map((s) => (
+                  <li key={s.BREAK_ID} className="py-2" style={{ borderColor: 'var(--border)' }}>
+                    <div className="flex justify-between gap-3"><span className="font-semibold min-w-0">{s.COUNTERPARTY}</span><span className="num text-xs muted shrink-0">{s.CLOSED_DATE}</span></div>
+                    <div className="text-xs text-2">{s.BREAK_TYPE} · <span className="mono">{s.RESOLUTION_CODE}</span></div>
+                    <div className="mono text-[11px] muted break-all">{s.BREAK_ID}</div>
+                  </li>
+                ))}
+              </ul>
+              <div className="hidden md:block overflow-x-auto relative">
                 <table className="data-table min-w-[560px]">
                   <thead><tr><th>Break</th><th>Counterparty</th><th>Type</th><th>Resolution</th><th>Closed</th></tr></thead>
                   <tbody>{d.similar.map((s) => <tr key={s.BREAK_ID}><td className="mono text-xs">{s.BREAK_ID}</td><td>{s.COUNTERPARTY}</td><td className="text-xs">{s.BREAK_TYPE}</td><td className="mono text-xs">{s.RESOLUTION_CODE}</td><td className="num text-xs">{s.CLOSED_DATE}</td></tr>)}</tbody>
