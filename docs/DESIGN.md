@@ -22,7 +22,7 @@ Reconciliation is two columns of records that should agree. The look borrows fro
 | `--surface-2` | `#ECEEF5` | `#1F2140` | Insets, table headers |
 | `--text` | `#17163A` | `#ECEDF7` | Body text |
 | `--text-2` | `#454A66` | `#B6B9D2` | Secondary text |
-| `--muted` | `#636884` | `#8D91B0` | Captions |
+| `--muted` | `#636884` | `#9397B6` | Captions |
 | `--border` | `#DADDE9` | `#2C2F52` | Rules |
 | `--ink` | `#2F2A8A` | `#A39DFF` | Brand, primary buttons, active tab |
 | `--match` | `#0B7A57` | `#3DDC9F` | Matched, resolved, within SLA |
@@ -44,3 +44,11 @@ Short fades on page change (`animation-fill-mode: backwards`), a pulsing seam wh
 
 ## What it avoids from the live packs
 No dark sidebar shell, no amber, lime, navy-and-pink or vermilion palette, no serif display type, no grid-paper background. The indigo-plus-mint pairing and the two-tile mark are not used elsewhere in the catalog.
+
+## Phone and accessibility
+- Below `md` the exception queue and the similar-breaks list render as stacked rows (counterparty, value, age and SLA on every row); the full tables return at `md`. Only small tables (fuzzy and tolerance examples) still scroll inside their card, and their long statement text wraps.
+- The page never scrolls sideways at 390 px; the tab row scrolls inside itself.
+- Dialogs (the Live-setup help) use `lib/use-dialog-keys.ts`: Escape closes, focus moves into the dialog and returns to the opener. The dialog caps its height to the viewport and scrolls inside.
+- Clickable queue rows are a mouse shortcut; the break ID in the first cell is a real link, and on phones the whole stacked row is a link.
+- Chart legends use `--text-2`, not the series colour (mint and lilac fail contrast as text). Input placeholders use `--muted`.
+- 11 px is the smallest text (eyebrows, table headers, captions). Dark `--muted` was lifted to `#9397B6` so captions pass 4.5:1 on the mint and rose tints too.

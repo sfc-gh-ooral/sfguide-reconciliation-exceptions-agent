@@ -84,7 +84,30 @@ export default function QueuePage() {
           <label><span className="sr-only">Team</span><select className="field !w-auto" value={team} onChange={(e) => setTeam(e.target.value)}>
             <option value="ALL">Any team</option>{data.teams.map((t) => <option key={t.TEAM_ID} value={t.TEAM_ID}>{t.NAME}</option>)}</select></label>
         </div>
-        <div className="overflow-x-auto relative -mx-4 md:mx-0">
+        {/* Phones: one stacked row per break so value, age and SLA stay visible; the table takes over at md. */}
+        <ul className="md:hidden divide-y -mx-4 border-t" style={{ borderColor: 'var(--border)' }}>
+          {rows.map((r) => (
+            <li key={r.BREAK_ID} style={{ borderColor: 'var(--border)' }}>
+              <Link href={`/break?id=${r.BREAK_ID}`} className="block px-4 py-3 no-underline hover:bg-[var(--ink-soft)]">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold">{r.COUNTERPARTY}</div>
+                    <div className="mono text-[11px] font-semibold break-all" style={{ color: 'var(--ink)' }}>{r.BREAK_ID}</div>
+                  </div>
+                  <div className="text-right shrink-0">
+                    <div className="num text-sm font-bold tabular">{r.RECON === 'Positions' ? '—' : usd(r.AMOUNT_USD)}</div>
+                    <div className="num text-xs muted">{r.AGE_DAYS}d{r.REASSIGNMENTS ? ` · ${r.REASSIGNMENTS} moves` : ''}</div>
+                  </div>
+                </div>
+                <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs text-2">
+                  <Tag tone={slaTone(r.SLA_STATUS)}>{r.SLA_STATUS}</Tag><span>{r.BREAK_TYPE}</span><span className="muted">· {r.TEAM}</span>
+                </div>
+              </Link>
+            </li>
+          ))}
+          {!rows.length && <li className="px-4 py-3 text-sm muted">No breaks match these filters.</li>}
+        </ul>
+        <div className="hidden md:block overflow-x-auto relative">
           <table className="data-table min-w-[860px]">
             <thead><tr><th>Break</th><Th k="COUNTERPARTY" sort={sort} setSort={setSort}>Counterparty</Th><th>Type</th><th>Team</th><Th k="AMOUNT_USD" right sort={sort} setSort={setSort}>Value</Th><Th k="AGE_DAYS" right sort={sort} setSort={setSort}>Age</Th><th>SLA</th><Th k="REASSIGNMENTS" right sort={sort} setSort={setSort}>Moves</Th></tr></thead>
             <tbody>

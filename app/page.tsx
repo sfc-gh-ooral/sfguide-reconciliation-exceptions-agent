@@ -12,6 +12,8 @@ import type { TaskRun } from '@/lib/types';
 
 const tick = { fontSize: 11, fill: 'var(--muted)' };
 const tip = { contentStyle: { background: 'var(--paper)', border: '1px solid var(--border)', borderRadius: 8, fontSize: 12, color: 'var(--text)' } };
+// Legend text in the text colour; Recharts defaults it to the series fill, which fails contrast for the mint and lilac series.
+const legend = { wrapperStyle: { fontSize: 12 }, formatter: (v: string) => <span style={{ color: 'var(--text-2)' }}>{v}</span> };
 
 export default function OverviewPage() {
   const [nonce, setNonce] = useState(0);
@@ -76,7 +78,7 @@ export default function OverviewPage() {
                 <XAxis dataKey="day" tick={tick} interval={3} tickLine={false} axisLine={false} />
                 <YAxis tick={tick} allowDecimals={false} tickLine={false} axisLine={false} />
                 <Tooltip {...tip} />
-                <Legend wrapperStyle={{ fontSize: 12 }} />
+                <Legend {...legend} />
                 <Bar dataKey="TOLERANCE" name="Tolerance pass" stackId="a" fill="var(--chart-tol)" />
                 <Bar dataKey="FUZZY" name="Fuzzy pass" stackId="a" fill="var(--chart-fuzzy)" radius={[3, 3, 0, 0]} />
                 <Line dataKey="OPENED" name="Breaks opened (still open)" stroke="var(--chart-break)" strokeWidth={2} dot={{ r: 2 }} />
@@ -135,7 +137,7 @@ export default function OverviewPage() {
               <XAxis dataKey="MONTH" tick={tick} tickLine={false} axisLine={false} />
               <YAxis tick={tick} allowDecimals={false} tickLine={false} axisLine={false} />
               <Tooltip {...tip} />
-              <Legend wrapperStyle={{ fontSize: 12 }} />
+              <Legend {...legend} />
               <Bar dataKey="AUTO" name="Auto-resolved" stackId="r" fill="var(--chart-tol)" />
               <Bar dataKey="ANALYST" name="Resolved by an analyst" stackId="r" fill="var(--chart-exact)" radius={[3, 3, 0, 0]} />
             </BarChart>
